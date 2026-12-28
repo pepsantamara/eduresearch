@@ -1,0 +1,36 @@
+---
+import cv from '../data/cv.json';
+const endpoint = import.meta.env.PUBLIC_FORMSPREE_ENDPOINT || '';
+const web3Key = import.meta.env.PUBLIC_WEB3FORMS_ACCESS_KEY || '';
+const formspree = /^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+\/?$/.test(endpoint) ? endpoint : '';
+const web3 = /^[A-Za-z0-9-]+$/.test(web3Key) ? web3Key : '';
+---
+<section id="contacto" class="section shell">
+  <div class="section-heading">
+    <div><p class="eyebrow" data-i18n="contactKicker">Construir juntos</p><h2 data-i18n="contactTitle">Servicios y colaboración</h2></div>
+    <p data-i18n="contactIntro">Abierto a colaboraciones científicas, formación, evaluación y transferencia con instituciones educativas.</p>
+  </div>
+  <div class="contact-grid">
+    <div>
+      <div id="services-list" class="services-list"></div>
+      <div class="email-box">
+        <p data-i18n="institutionalEmail">Correo institucional</p>
+        <a href={'mailto:'+cv.profile.email}>{cv.profile.email}</a>
+        <button id="copy-email" class="text-btn" type="button" data-i18n="copyEmail">Copiar email</button>
+      </div>
+    </div>
+    <form id="contact-form" class="contact-form" data-formspree={formspree} data-web3={web3}>
+      <h3 data-i18n="sendMessage">Enviar una consulta</h3>
+      <p id="form-description" data-i18n="formFallback">Si el formulario aún no está configurado, abrirá tu cliente de correo.</p>
+      <label><span data-i18n="name">Nombre</span><input type="text" name="name" id="contact-name" required autocomplete="name" maxlength="120" /></label>
+      <label><span data-i18n="email">Correo electrónico</span><input type="email" name="email" required autocomplete="email" maxlength="200" /></label>
+      <label><span data-i18n="subject">Asunto</span><input type="text" name="subject" id="contact-subject" required maxlength="160" /></label>
+      <label><span data-i18n="message">Mensaje</span><textarea name="message" rows="5" required maxlength="3000"></textarea></label>
+      <div class="honey" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
+      <p class="fineprint" data-i18n="formPrivacy">Tus datos se usan para responder a esta consulta. No envíes información sensible. Si se configura un proveedor externo, el envío se procesa mediante dicho servicio.</p>
+      <label class="consent"><input type="checkbox" required name="consent" /><span data-i18n="consent">Acepto el tratamiento de mis datos para responder a la consulta.</span></label>
+      <button type="submit" class="button primary" id="form-submit"><span data-i18n="send">Enviar consulta</span><span aria-hidden="true">›</span></button>
+      <p id="form-status" role="status"></p>
+    </form>
+  </div>
+</section>

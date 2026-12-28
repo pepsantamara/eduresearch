@@ -1,0 +1,26 @@
+---
+const home = import.meta.env.BASE_URL;
+---
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href={home} aria-label="Inicio / Home">
+      <span class="brand-mark">JS<span>.</span></span>
+      <span class="brand-text">José Sánchez-Santamaría<small>UCLM · CUENCA</small></span>
+    </a>
+    <button class="menu-button icon-button" type="button" aria-expanded="false" aria-controls="primary-nav" id="nav-toggle" aria-label="Abrir menú / Open menu">☰</button>
+    <nav id="primary-nav" aria-label="Navegación principal / Main navigation">
+      <a href="#trayectoria" data-i18n="navCareer">Trayectoria</a>
+      <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
+      <a href="#publicaciones" data-i18n="navPublications">Publicaciones</a>
+      <a href="#congresos" data-i18n="navEvents">Congresos</a>
+      <a class="nav-contact" href="#contacto" data-i18n="navContact">Contacto</a>
+    </nav>
+    <div class="header-controls">
+      <div class="lang-control" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="icon-button theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema / Change theme" aria-pressed="false"><span aria-hidden="true">◐</span></button>
+    </div>
+  </div>
+</header>

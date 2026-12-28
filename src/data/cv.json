@@ -1,0 +1,4527 @@
+{
+  "meta": {
+    "source": "CVN FECYT · UCLM",
+    "sourceDate": "2026-12-28",
+    "scope": "Registros del CVN depurados; no es una comprobación bibliométrica externa.",
+    "publicationSourceCount": 140,
+    "publicationExcludedCount": 5,
+    "publicationMergedCount": 42,
+    "projectSourceCount": 26,
+    "duplicateContractRecords": [
+      3
+    ],
+    "possibleDuplicateCompetitiveRecords": [
+      10
+    ],
+    "citationNote": "Citas orientativas a partir del CVN; revisar autoría completa, apellidos, editores e identificadores antes de usarlas.",
+    "linkNote": "Enlaces normalizados y contrastes selectivos con las fuentes editoriales o catálogos públicos. No se ha comprobado el estado HTTP de todos.",
+    "publicationQualityNote": "Las referencias incluidas representan registros depurados; las importaciones antiguas pueden omitir coautoría u otros datos bibliográficos. Agrupaciones conservadoras por título, año y fuente; casos dudosos señalados. Se contrastaron selectivamente referencias con páginas editoriales.",
+    "excludedPublicationRecords": [
+      45,
+      79,
+      83,
+      92,
+      140
+    ]
+  },
+  "profile": {
+    "name": "José Sánchez-Santamaría",
+    "title": {
+      "es": "Profesor Titular de Universidad",
+      "en": "Associate Professor (Profesor Titular)"
+    },
+    "institution": "Universidad de Castilla-La Mancha",
+    "faculty": {
+      "es": "Facultad de Ciencias de la Educación y Humanidades · Cuenca",
+      "en": "Faculty of Education Sciences and Humanities · Cuenca"
+    },
+    "department": "Departamento de Pedagogía",
+    "email": "Jose.SSantamaria@uclm.es",
+    "orcid": "0000-0002-5179-4555",
+    "summary": {
+      "es": "Investigo cómo promover procesos educativos exitosos para todas las personas desde la equidad educativa. Trabajo en orientación, competencia investigadora, evaluación y formación de profesionales de la educación, con especial atención a la inteligencia artificial y la integridad académica.",
+      "en": "I investigate how to promote successful educational processes for everyone through educational equity. My work focuses on guidance, research competence, assessment and professional development in education, with particular attention to artificial intelligence and academic integrity."
+    },
+    "roles": [
+      "Coordinador de GRIOCE",
+      "Presidente de FEAE-CLM",
+      "Secretario de AIDIPE"
+    ],
+    "rolesEn": [
+      "GRIOCE Coordinator",
+      "President of FEAE-CLM",
+      "Secretary of AIDIPE"
+    ],
+    "interests": {
+      "es": [
+        "Equidad educativa",
+        "Orientación educativa y profesional",
+        "Competencia investigadora",
+        "IA e integridad académica",
+        "Formación docente y microcredenciales"
+      ],
+      "en": [
+        "Educational equity",
+        "Educational and career guidance",
+        "Research competence",
+        "AI and academic integrity",
+        "Teacher education and microcredentials"
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "id": "ptu",
+      "category": "teaching",
+      "date": "2022-11-10",
+      "title": {
+        "es": "Profesor Titular de Universidad",
+        "en": "Associate Professor (Profesor Titular)"
+      },
+      "organization": "Universidad de Castilla-La Mancha · Cuenca",
+      "description": {
+        "es": "Departamento de Pedagogía, dedicación a tiempo completo.",
+        "en": "Department of Pedagogy, full-time appointment."
+      }
+    },
+    {
+      "id": "grioce",
+      "category": "management",
+      "date": null,
+      "title": {
+        "es": "Coordinador de GRIOCE",
+        "en": "GRIOCE Coordinator"
+      },
+      "organization": "UCLM",
+      "description": {
+        "es": "Grupo de Investigación en Orientación, Calidad y Equidad Educativas. El grupo figura desde 2014; la fecha del cargo no consta en el CVN.",
+        "en": "Research Group on Guidance, Quality and Educational Equity. The group is recorded since 2014; appointment date not stated in the CVN."
+      }
+    },
+    {
+      "id": "feae",
+      "category": "management",
+      "date": null,
+      "title": {
+        "es": "Presidente de FEAE-CLM",
+        "en": "President of FEAE-CLM"
+      },
+      "organization": "Fórum Europeo de Administradores de la Educación",
+      "description": {
+        "es": "Cargo recogido en el resumen del CVN.",
+        "en": "Role listed in the CVN summary."
+      }
+    },
+    {
+      "id": "aidipe",
+      "category": "management",
+      "date": null,
+      "title": {
+        "es": "Secretario de AIDIPE",
+        "en": "Secretary of AIDIPE"
+      },
+      "organization": "AIDIPE",
+      "description": {
+        "es": "Cargo recogido en el resumen del CVN.",
+        "en": "Role listed in the CVN summary."
+      }
+    },
+    {
+      "id": "acquin",
+      "category": "international",
+      "date": null,
+      "title": {
+        "es": "Consultor",
+        "en": "Consultant"
+      },
+      "organization": "ACQUIN · Alemania",
+      "description": {
+        "es": "Consultoría internacional citada en el CVN.",
+        "en": "International consultancy listed in the CVN."
+      }
+    },
+    {
+      "id": "eaea",
+      "category": "international",
+      "date": "2020-04-01",
+      "title": {
+        "es": "Consultoría e informe de situación",
+        "en": "Consultancy and situational report"
+      },
+      "organization": "European Association for the Education of Adults · Bélgica",
+      "description": {
+        "es": "Informe sobre desafíos del sistema español; contrato registrado en 2020.",
+        "en": "Report on challenges facing the Spanish system; contract recorded in 2020."
+      }
+    },
+    {
+      "id": "sep",
+      "category": "international",
+      "date": null,
+      "title": {
+        "es": "Consultor",
+        "en": "Consultant"
+      },
+      "organization": "Secretaría de Educación Pública (SEP) · México",
+      "description": {
+        "es": "Consultoría citada en el resumen del CVN.",
+        "en": "Consultancy listed in the CVN summary."
+      }
+    },
+    {
+      "id": "unesco",
+      "category": "international",
+      "date": null,
+      "title": {
+        "es": "Invitado en temas de IA",
+        "en": "Invited contributor on AI"
+      },
+      "organization": "UNESCO",
+      "description": {
+        "es": "Colaboración citada en el resumen del CVN.",
+        "en": "Collaboration listed in the CVN summary."
+      }
+    },
+    {
+      "id": "cedefop",
+      "category": "management",
+      "date": null,
+      "title": {
+        "es": "Miembro de CareersNet",
+        "en": "CareersNet member"
+      },
+      "organization": "CEDEFOP",
+      "description": {
+        "es": "Red internacional de orientación profesional.",
+        "en": "International career guidance network."
+      }
+    },
+    {
+      "id": "redia",
+      "category": "management",
+      "date": null,
+      "title": {
+        "es": "Miembro de Red-IA-ES",
+        "en": "Red-IA-ES member"
+      },
+      "organization": "AIDIPE",
+      "description": {
+        "es": "Red de inteligencia artificial en educación superior.",
+        "en": "Network on artificial intelligence in higher education."
+      }
+    },
+    {
+      "id": "marruecos",
+      "category": "international",
+      "date": "2005-03-01",
+      "title": {
+        "es": "Asesor pedagógico y evaluador",
+        "en": "Educational adviser and evaluator"
+      },
+      "organization": "UCLM · Ait Baha, Marruecos",
+      "description": {
+        "es": "Proyecto de cooperación internacional de educación para el desarrollo (3 meses).",
+        "en": "International development education cooperation project (3 months)."
+      }
+    },
+    {
+      "id": "congreso-2024",
+      "category": "management",
+      "date": "2024-09-02",
+      "title": {
+        "es": "Organización del II Congreso Internacional de Formación en la Práctica de la Psicología",
+        "en": "Organisation of the II International Conference on Training in Psychological Practice"
+      },
+      "organization": "Congreso internacional",
+      "description": {
+        "es": "Organización de actividades de I+D+i consignada en el CVN.",
+        "en": "Organisation of R&D activities recorded in the CVN."
+      }
+    },
+    {
+      "id": "formacion-2016",
+      "category": "teaching",
+      "date": "2016-11-07",
+      "title": {
+        "es": "Estrategias docentes para la tutoría y evaluación de competencias en los TFG",
+        "en": "Teaching strategies for supervision and assessment of undergraduate dissertations"
+      },
+      "organization": "Unidad de Desarrollo Profesional · UCLM",
+      "description": {
+        "es": "Acción formativa de 20 horas para reforzar competencias docentes de tutorización y evaluación.",
+        "en": "20-hour professional development course on supervision and assessment."
+      }
+    },
+    {
+      "id": "isin-2005",
+      "category": "management",
+      "date": "2005-01-01",
+      "title": {
+        "es": "Plan Estratégico de Investigación Sociosanitaria Innovadora (ISIN-2005)",
+        "en": "Strategic Plan for Innovative Health and Social Care Research (ISIN-2005)"
+      },
+      "organization": "Generalitat Valenciana",
+      "description": {
+        "es": "Acción Especial de I+D+i, referencia AEO5/101.",
+        "en": "Special R&D initiative, reference AEO5/101."
+      }
+    },
+    {
+      "id": "edo-2005",
+      "category": "international",
+      "date": "2005-01-01",
+      "title": {
+        "es": "European Dependence Observatory",
+        "en": "European Dependence Observatory"
+      },
+      "organization": "Programa Nacional de Cooperación Internacional de Ciencia y Tecnología",
+      "description": {
+        "es": "Acción complementaria de I+D+i, referencia SEJ2004-A-0139-E.",
+        "en": "Complementary R&D initiative, reference SEJ2004-A-0139-E."
+      }
+    },
+    {
+      "id": "jornada-familias",
+      "category": "management",
+      "date": "2004-10-22",
+      "title": {
+        "es": "Jornada sobre nuevos retos de las familias con personas dependientes",
+        "en": "Conference on new challenges for families with dependent persons"
+      },
+      "organization": "Atención sociosanitaria",
+      "description": {
+        "es": "Acción dinamizadora de I+D+i, referencia IIACDI/2004/94.",
+        "en": "R&D promotion initiative, reference IIACDI/2004/94."
+      }
+    },
+    {
+      "id": "jornada-residencias",
+      "category": "management",
+      "date": "2004-09-29",
+      "title": {
+        "es": "Jornadas sobre residencias, centros de día y viviendas adaptadas para mayores",
+        "en": "Conference on residential care, day centres and adapted housing for older people"
+      },
+      "organization": "Atención sociosanitaria",
+      "description": {
+        "es": "Acción dinamizadora de I+D+i, referencia IIACDI/2004/93.",
+        "en": "R&D promotion initiative, reference IIACDI/2004/93."
+      }
+    }
+  ],
+  "education": [
+    {
+      "date": "2014-09-25",
+      "title": "Equidad educativa: diseño y validación de una guía para evaluar la contribución de los departamentos de orientación a la promoción de la equidad",
+      "institution": "Universidad de Castilla-La Mancha",
+      "type": "Tesis doctoral",
+      "note": "Sobresaliente cum laude"
+    },
+    {
+      "date": "2005-11-30",
+      "title": "Diploma de Estudios Avanzados en Antropología Social",
+      "institution": "Universitat de València"
+    },
+    {
+      "date": "2001-11-30",
+      "title": "Máster Universitario en Educación Social",
+      "institution": "Universidad de Sevilla"
+    },
+    {
+      "date": "2001-04-21",
+      "title": "Licenciado en Pedagogía",
+      "institution": "Universitat de València"
+    },
+    {
+      "date": "2000-10-01",
+      "title": "Posgrado en Animación Sociocultural",
+      "institution": "Universidad de Sevilla"
+    }
+  ],
+  "projects": [
+    {
+      "id": "competitive-1",
+      "category": "competitive",
+      "title": "Proyecto de innovación docente Chatbots que acompañan: como la IA puede apoyar al profesorado y personalizar el aprendizaje desde una perspectiva de equidad educativa",
+      "scope": "Autonómica",
+      "institution": "Universidad Castilla-La Mancha",
+      "funder": "Universidad de Castilla La Mancha",
+      "start": "2026-12-22",
+      "duration": "2 meses - 23 días",
+      "amountEUR": 470.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 1,
+      "kind": "project"
+    },
+    {
+      "id": "competitive-2",
+      "category": "competitive",
+      "title": "La competencia investigadora en la práctica formativa y profesional de educación infantil y primaria: análisis del contexto y propuestas de mejora informadas por la evidencia",
+      "scope": "Nacional",
+      "institution": null,
+      "funder": null,
+      "start": "2026-09-01",
+      "duration": "3 años",
+      "amountEUR": 43750.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 2,
+      "kind": "project",
+      "note": "Proyecto CIEDU; el CVN registra el importe total, no desglosa su financiación ni el rol individual."
+    },
+    {
+      "id": "competitive-3",
+      "category": "competitive",
+      "title": "LA COMPETENCIA INVESTIGADORA EN LA EDUCACIÓN SOCIAL DE CASTILLA-LA MANCHA",
+      "scope": "Autonómica",
+      "institution": "UCLM, UVA, UB, UABC, UNAM",
+      "funder": "Agencia Regional de Investigación e Innovación de Castilla-La Mancha",
+      "start": "2024-05-01",
+      "duration": "1 año - 12 meses - 4 días",
+      "amountEUR": 24900.0,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 3,
+      "kind": "project"
+    },
+    {
+      "id": "competitive-4",
+      "category": "competitive",
+      "title": "Mejora de la empleabilidad del estudiantado universitario de educación: la competencia comunicativa oral desde un enfoque de práctica reflexiva",
+      "scope": "Autonómica",
+      "institution": "Grupo de Investigación en Orientación, Calidad y Equidad Educativas",
+      "funder": "Universidad de Castilla-La Mancha. Referencia: 2022-GRIN-34486",
+      "start": "2023-04-01",
+      "duration": "2 años",
+      "amountEUR": 7755.55,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 4,
+      "kind": "project"
+    },
+    {
+      "id": "competitive-5",
+      "category": "competitive",
+      "title": "Aprendemos \"ENTER\" Culturas 2.0: jóvenes y educACción contra el racismo",
+      "scope": "Nacional",
+      "institution": "FUNDACIÓN LA CAIXA",
+      "funder": "FUNDACIÓN LA CAIXA",
+      "start": "2021-11-02",
+      "duration": "1 año - 1 mes - 29 días",
+      "amountEUR": 24790.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 5,
+      "kind": "project"
+    },
+    {
+      "id": "competitive-6",
+      "category": "competitive",
+      "title": "Análisis de los factores explicativos del abandono de los estudios universitarios y acciones estratégicas para su mejora y prevención (AbAcU)",
+      "scope": "Nacional",
+      "institution": "-",
+      "funder": "Ministerio de Ciencia e Innovación",
+      "start": "2021-01-01",
+      "duration": "2 años - 12 meses - 4 días",
+      "amountEUR": 45000.0,
+      "role": "Miembro del equipo; el CVN identifica a Pedro Ricardo Álvarez Pérez y David López Aguilar como IP.",
+      "sourceRecord": 6,
+      "kind": "project"
+    },
+    {
+      "id": "competitive-7",
+      "category": "competitive",
+      "title": "APRENDEMOS \"ENTER\"- CULTURAS: A UN CLICK DE LA COHESIÓN SOCIAL INTERCULTURAL (¡DALE A LA TECLA!)",
+      "scope": "Nacional",
+      "institution": "JCCM: Consejería de Educación, Cultura y Deportes. Delegación Provincial de Albacete. Cruz Roja, Cáritas, Secretariado Gitano.",
+      "funder": "FUNDACIÓN LA CAIXA",
+      "start": "2019-09-02",
+      "duration": "1 año - 5 meses - 1 día",
+      "amountEUR": 16300.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 7,
+      "kind": "project"
+    },
+    {
+      "id": "competitive-8",
+      "category": "competitive",
+      "title": "AYUDA MOVILIDAD JOSÉ CASTILLEJO - JOSÉ SÁNCHEZ SANTAMARÍA",
+      "scope": "Nacional",
+      "institution": null,
+      "funder": "SECRETARÍA DE ESTADO DE EDUCACIÓN Y UNIVERSIDADES",
+      "start": "2016-06-01",
+      "duration": "3 meses - 1 día",
+      "amountEUR": 10260.0,
+      "role": "Beneficiario consignado de la ayuda de movilidad",
+      "sourceRecord": 8,
+      "kind": "mobility"
+    },
+    {
+      "id": "competitive-9",
+      "category": "competitive",
+      "title": "Enseñanza y aprendizaje del emprendimiento social en la universidad. Experiencias formativas y valoración de los aprendizajes sobre emprendimiento social.",
+      "scope": "Autonómica",
+      "institution": "Universitat de València, Universidad de Castilla la Mancha, Universidad Europea de Valencia",
+      "funder": "Generalitat Valenciana; Conselleria de Educacion, Cultura y Deporte; Dirección General de Universidad, Estudios Superiores y Ciencia",
+      "start": "2015-01-01",
+      "duration": "2 años",
+      "amountEUR": 8000.0,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 9,
+      "kind": "project"
+    },
+    {
+      "id": "competitive-11",
+      "category": "competitive",
+      "title": "Análisis de las prácticas de enseñanza para el aprendizaje en la formación de los futuros docentes. Una perspectiva competencial aplicada al EEES en el Título de Grado de Maestro y Máster",
+      "scope": "Otros",
+      "institution": "Universidad de Castilla-La Mancha",
+      "funder": "Departamento de Pedagogía. Universidad de Castilla-La Mancha",
+      "start": "2014-01-01",
+      "duration": "6 meses - 1 día",
+      "amountEUR": 3000.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 11,
+      "kind": "project",
+      "note": "Título similar a otra entrada, conservada por diferencia de fecha e importe."
+    },
+    {
+      "id": "competitive-12",
+      "category": "competitive",
+      "title": "Análisis de la orientación profesional en Castilla-La Mancha.",
+      "scope": "Unión Europea",
+      "institution": "Universidad de Castilla-La Mancha",
+      "funder": "Proyectos de Investigación Científica y Transferencia Tecnológica. Orden 16/7/2010 de la Consejería de Educación, Ciencia y Cultura de Castilla La Mancha. Nº. Expediente: POII11-0262-2746.",
+      "start": "2014-01-01",
+      "duration": "3 años",
+      "amountEUR": 50000.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 12,
+      "note": "Registro 10 de título y cuantía coincidentes excluido del cómputo; confirmar si corresponde al mismo proyecto.",
+      "kind": "project"
+    },
+    {
+      "id": "competitive-13",
+      "category": "competitive",
+      "title": "Análisis de las prácticas de enseñanza para el aprendizaje en la formación de futuros docentes. Una perspectiva competencial aplicada al EEES en el Título de Grado de Maestro y Máster",
+      "scope": "Autonómica",
+      "institution": "Universidad de Castilla La Mancha",
+      "funder": "Departamento de Pedagogía de la Universidad de Castilla La Mancha",
+      "start": "2013-09-01",
+      "duration": "1 año",
+      "amountEUR": 1200.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 13,
+      "kind": "project",
+      "note": "Título similar a otra entrada, conservada por diferencia de fecha e importe."
+    },
+    {
+      "id": "competitive-14",
+      "category": "competitive",
+      "title": "Validación de un instrumento de evaluación de estilos educativos familiares (DEEF) y establecimiento de lineamientos para el diseño de programas de intervención con familias.",
+      "scope": "Nacional",
+      "institution": "Universitat de València, Universidad de Castilla-La Mancha, Universidad de Valladolid, Universitat Jaume I.",
+      "funder": "Ministerio de Innovación y Ciencia. Plan Nacional de I+D+I 2008-2011. Referencia: EDU2011-29467",
+      "start": "2012-01-01",
+      "duration": "4 años",
+      "amountEUR": 70000.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 14,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-1",
+      "category": "transfer",
+      "title": "Integración de la inteligencia artificial en la enseñanza, su impacto pedagógico en la formación docente y su relación con el plágio inteligente en la enseñanza",
+      "scope": "Unión Europea",
+      "institution": "UAC, USC, UVigo, UCLM, UGR, UIB, VIU",
+      "funder": "Xunta de Galicia - Conselleria de Cultura, Educación e Ordenación Universitaria",
+      "start": "2024-04-01",
+      "duration": "8 meses - 3 días",
+      "amountEUR": 18300.0,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 1,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-2",
+      "category": "transfer",
+      "title": "Formación a través de cursos/seminarios de Modelos Pedagógicos y Currículo en Educación Superior dentro del Máster Universitario en Docencia Superior Universitario Per 9133.",
+      "scope": "Unión Europea",
+      "institution": "UNIVERSIDAD INTERNACIONAL DE LA RIOJA SA",
+      "funder": "UNIVERSIDAD INTERNACIONAL DE LA RIOJA SA",
+      "start": "2024-03-18",
+      "duration": "11 meses - 24 días",
+      "amountEUR": 3030.46,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 2,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-4",
+      "category": "transfer",
+      "title": "Formación a través de cursos/seminarios en Trabajo de Fin de Máster dentro del Máster Universitario en Docencia Superior Universitario Per 8458.",
+      "scope": "Unión Europea",
+      "institution": "UNIVERSIDAD INTERNACIONAL DE LA RIOJA SA",
+      "funder": "UNIVERSIDAD INTERNACIONAL DE LA RIOJA SA",
+      "start": "2024-03-04",
+      "duration": "6 meses - 27 días",
+      "amountEUR": 3127.62,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 4,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-5",
+      "category": "transfer",
+      "title": "AULA DE INNOVACIÓN E INCLUSIÓN SOCIAL EN LA UNIVERSIDAD DE CASTILLA-LA MANCHA",
+      "scope": "Unión Europea",
+      "institution": "LABORVALÍA",
+      "funder": "LABORVALÍA",
+      "start": "2021-12-01",
+      "duration": "1 año",
+      "amountEUR": 10000.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 5,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-6",
+      "category": "transfer",
+      "title": "Elaboración de material didáctico, tutorización y evaluación de acción formativa COACHING Y MINDFULNESS EN EDUCACIÓN",
+      "scope": "Unión Europea",
+      "institution": "FUNDACIÓN FORMACIÓN Y EMPLEO DE CASTILLA LA MANCHA",
+      "funder": "FUNDACIÓN FORMACIÓN Y EMPLEO DE CASTILLA LA MANCHA",
+      "start": "2021-09-20",
+      "duration": "1 mes - 14 días",
+      "amountEUR": 780.0,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 6,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-7",
+      "category": "transfer",
+      "title": "Diseño de material didáctico, tutorización y evaluación de acción formativa COACHING Y MINDFULNESS EN EDUCACIÓN",
+      "scope": "Unión Europea",
+      "institution": "FUNDACIÓN FORMACIÓN Y EMPLEO DE CASTILLA LA MANCHA",
+      "funder": "FUNDACIÓN FORMACIÓN Y EMPLEO DE CASTILLA LA MANCHA",
+      "start": "2020-11-03",
+      "duration": "1 mes - 15 días",
+      "amountEUR": 759.0,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 7,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-8",
+      "category": "transfer",
+      "title": "Informe de situación es sensibilizar a las autoridades españolas y interesados en los desafíos del sistema actual",
+      "scope": "Unión Europea",
+      "institution": "European Association for the Education of Adults (EAEA)",
+      "funder": "European Association for the Education of Adults (EAEA)",
+      "start": "2020-04-01",
+      "duration": "10 meses - 5 días",
+      "amountEUR": 8500.0,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 8,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-9",
+      "category": "transfer",
+      "title": "ELABORACIÓN MATERIA DIDACTICO, TUTORIZACIÓN Y EVALUACIÓN DE ACCIÓN FORMATIVA COACHING Y MINFUNLNESS EN EDUCACIÓN",
+      "scope": "Unión Europea",
+      "institution": "FUNDACIÓN FORMACIÓN Y EMPLEO DE CASTILLA LA MANCHA",
+      "funder": "FUNDACIÓN FORMACIÓN Y EMPLEO DE CASTILLA LA MANCHA",
+      "start": "2019-12-11",
+      "duration": "1 mes - 14 días",
+      "amountEUR": 600.03,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 9,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-10",
+      "category": "transfer",
+      "title": "Experto en Orientación Profesional, Formación y Empleo (UCTR170296)",
+      "scope": "Unión Europea",
+      "institution": "Junta de Comunidades de Castilla-La Mancha",
+      "funder": "Consejería de Economía y Hacienda",
+      "start": "2017-09-19",
+      "duration": "3 meses - 13 días",
+      "amountEUR": 67760.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 10,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-11",
+      "category": "transfer",
+      "title": "ASESORÍA DIDÁCTICA, EVALUACIÓN Y DISEÑO DE DOCENTE SOBRE FORMACIÓN PEDAGÓGICA PARA EL ACCESO DE LA FUNDACIÓN PÚBLICA DE LA JUNTA DE COMUNIDADES DE CASTILLA LA MANCHA DEL PERFIL PROFESIONAL DE TRABAJO SOCIAL",
+      "scope": "Unión Europea",
+      "institution": "FUNDACIÓN FORMACIÓN Y EMPLEO DE CASTILLA LA MANCHA",
+      "funder": "FUNDACIÓN FORMACIÓN Y EMPLEO DE CASTILLA LA MANCHA",
+      "start": "2016-11-11",
+      "duration": "14 días",
+      "amountEUR": 4302.0,
+      "role": "Única persona consignada en el campo IP/Co-IP del CVN",
+      "sourceRecord": 11,
+      "kind": "project"
+    },
+    {
+      "id": "transfer-12",
+      "category": "transfer",
+      "title": "SERVICIO PARA LA ELABORACIÓN DE UN ESTUDIO SOBRE LUCHA Y PREVENCIÓN DEL ABANDONO TEMPRANO EN LA EDUCACIÓN Y FORMACIÓN DE CASTILLA-LA MANCHA (09 MAY 2011).",
+      "scope": "Unión Europea",
+      "institution": "DIRECCIÓN GENERAL DE LA CIUDADANÍA ESPAÑOLA EN EL EXTERIOR",
+      "funder": "DIRECCIÓN GENERAL DE LA CIUDADANÍA ESPAÑOLA EN EL EXTERIOR",
+      "start": "2011-05-09",
+      "duration": "4 meses - 9 días",
+      "amountEUR": 41300.0,
+      "role": "Equipo consignado en el CVN; rol individual no desglosado",
+      "sourceRecord": 12,
+      "kind": "project"
+    }
+  ],
+  "publications": [
+    {
+      "id": "pub-1",
+      "title": "Satisfacción y compromiso académico desde la experiencia formativa del estudiantado",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Maria Jose Galvan Bovaira",
+        "Ana Rodriguez",
+        "Alejandra Pascual"
+      ],
+      "year": 2027,
+      "type": "article",
+      "venue": "Revista Española de Pedagogía",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": "WOS (JCR)",
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": "0034-9461",
+      "status": "forthcoming",
+      "sourceRecords": [
+        1
+      ],
+      "note": "Fecha 2027 en un CVN del 28/12/2026; no se contabiliza como publicación ya aparecida.",
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Maria Jose",
+          "family": "Galvan Bovaira"
+        },
+        {
+          "given": "Ana",
+          "family": "Rodriguez"
+        },
+        {
+          "given": "Alejandra",
+          "family": "Pascual"
+        }
+      ]
+    },
+    {
+      "id": "pub-2",
+      "title": "La competencia investigadora en educación social: currículo, profesorado y profesionales",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "María José Galván-Bovaira",
+        "María Gracia Ballester-Vila",
+        "Natalia Hipólito Ruiz"
+      ],
+      "year": 2026,
+      "type": "article",
+      "venue": "Pedagogía Social. Revista Interuniversitaria",
+      "publisher": "UNED SIPS",
+      "volume": "49",
+      "pages": "19–43",
+      "impact": "SCOPUS (SJR)",
+      "url": "https://doi.org/10.7179/PSRI_2026.49.01",
+      "doi": "10.7179/PSRI_2026.49.01",
+      "isbn": null,
+      "issn": "1989-9742",
+      "status": "cvn",
+      "sourceRecords": [
+        2
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "María José",
+          "family": "Galván-Bovaira"
+        },
+        {
+          "given": "María Gracia",
+          "family": "Ballester-Vila"
+        },
+        {
+          "given": "Natalia",
+          "family": "Hipólito Ruiz"
+        }
+      ],
+      "verificationURL": "https://recyt.fecyt.es/index.php/PSRI/article/download/120612/88674"
+    },
+    {
+      "id": "pub-3",
+      "title": "Tutoría académica y desarrollo de la competencia comunicativa oral: una intervención piloto mediada por chatbots",
+      "authors": [
+        "Maria Jose Galvan Bovaira",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2026,
+      "type": "article",
+      "venue": "Revista Española de Orientación y Psicopedagogía",
+      "publisher": "UNED",
+      "volume": "3",
+      "pages": "71–88",
+      "impact": "SCOPUS (SJR)",
+      "url": "https://revistas.uned.es/index.php/reop/article/view/49357",
+      "doi": null,
+      "isbn": null,
+      "issn": "1989-7448",
+      "status": "cvn",
+      "sourceRecords": [
+        3
+      ],
+      "authorNames": [
+        {
+          "given": "Maria Jose",
+          "family": "Galvan Bovaira"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-4",
+      "title": "Las redes sociales para la investigación educativa desde la perspectiva del personal investigador",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "María José Galván-Bovaira",
+        "Gabriela de la Cruz Flores",
+        "Francisco M. Aliaga-Abad"
+      ],
+      "year": 2026,
+      "type": "article",
+      "venue": "Revista Fuentes",
+      "publisher": null,
+      "volume": "28(2)",
+      "pages": "214–230",
+      "impact": "SCOPUS (SJR)",
+      "url": "https://doi.org/10.12795/revistafuentes.2026.28917",
+      "doi": "10.12795/revistafuentes.2026.28917",
+      "isbn": null,
+      "issn": "2172-7775",
+      "status": "cvn",
+      "sourceRecords": [
+        4
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "María José",
+          "family": "Galván-Bovaira"
+        },
+        {
+          "given": "Gabriela",
+          "family": "de la Cruz Flores"
+        },
+        {
+          "given": "Francisco M.",
+          "family": "Aliaga-Abad"
+        }
+      ],
+      "verificationURL": "https://doi.org/10.12795/revistafuentes.2026.28917"
+    },
+    {
+      "id": "pub-5",
+      "title": "La competencia investigadora en Pedagogía Social y Educación Social",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Eva María Olmedo-Moreno",
+        "Gabriela de la Cruz"
+      ],
+      "year": 2026,
+      "type": "editorial",
+      "venue": "Pedagogía Social. Revista Interuniversitaria",
+      "publisher": null,
+      "volume": "49",
+      "pages": "9–15",
+      "impact": "WOS (JCR)",
+      "url": "https://doi.org/10.7179/PSRI_2026.49.00",
+      "doi": "10.7179/PSRI_2026.49.00",
+      "isbn": null,
+      "issn": "1989-9742",
+      "status": "cvn",
+      "sourceRecords": [
+        5
+      ],
+      "note": "Presentación del monográfico, según la página de la revista.",
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Eva María",
+          "family": "Olmedo-Moreno"
+        },
+        {
+          "given": "Gabriela",
+          "family": "de la Cruz"
+        }
+      ],
+      "verificationURL": "https://recyt.fecyt.es/index.php/PSRI/article/view/121798"
+    },
+    {
+      "id": "pub-6",
+      "title": "The Concept of Educational Equity in Educational Research: A Scoping Review",
+      "authors": [
+        "Mery Morales-Javela",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2026,
+      "type": "article",
+      "venue": "Revista Electrónica Educare",
+      "publisher": null,
+      "volume": "30(2)",
+      "pages": "1–28",
+      "impact": "SCOPUS (SJR)",
+      "url": "https://doi.org/10.15359/ree.30-2.21275",
+      "doi": "10.15359/ree.30-2.21275",
+      "isbn": null,
+      "issn": "1409-4258",
+      "status": "cvn",
+      "sourceRecords": [
+        6
+      ],
+      "note": "Versión definitiva localizada en la página de la revista; sustituye el enlace de preprint del CVN.",
+      "authorNames": [
+        {
+          "given": "Mery",
+          "family": "Morales-Javela"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ],
+      "verificationURL": "https://www.revistas.una.ac.cr/index.php/EDUCARE/article/view/21275"
+    },
+    {
+      "id": "pub-110",
+      "title": "AI-assisted university training for educators: Plagiarism, ethics, and research skills development",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Maria Jose Galvan Bovaira",
+        "Natalia Hipolito Ruiz",
+        "Carmen Carmona Rodriguez"
+      ],
+      "year": 2026,
+      "type": "chapter",
+      "venue": "Ethical challenges of AI in academia: Impact and implications for higher education",
+      "publisher": "Peter Lang",
+      "volume": null,
+      "pages": "321–345",
+      "impact": null,
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=10929473",
+      "doi": null,
+      "isbn": "978-3-631-94126-3",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        110
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Maria Jose",
+          "family": "Galvan Bovaira"
+        },
+        {
+          "given": "Natalia",
+          "family": "Hipolito Ruiz"
+        },
+        {
+          "given": "Carmen",
+          "family": "Carmona Rodriguez"
+        }
+      ]
+    },
+    {
+      "id": "pub-111",
+      "title": "Recursos y fuentes para una educación basada en la evidencia",
+      "authors": [
+        "Francisco M Aliaga",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2026,
+      "type": "chapter",
+      "venue": "Las pruebas en educación. Políticas y prácticas informadas por la evidencia",
+      "publisher": "Narcea",
+      "volume": null,
+      "pages": "1–20",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        111
+      ],
+      "authorNames": [
+        {
+          "given": "Francisco M",
+          "family": "Aliaga"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-112",
+      "title": "La IA en la investigación académica: un análisis de sus limitaciones y posibilidades",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Maria Gracia Ballester Vila"
+      ],
+      "year": 2026,
+      "type": "chapter",
+      "venue": "Nuevas perspectivas sobre ética e integridad académica en la docencia y la investigación universitaria",
+      "publisher": "UNESCO",
+      "volume": null,
+      "pages": "43–60",
+      "impact": null,
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000399295",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        112
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Maria Gracia",
+          "family": "Ballester Vila"
+        }
+      ]
+    },
+    {
+      "id": "pub-7",
+      "title": "La educación soñada: una perspectiva artística para la transformación educativa ecuatoriana",
+      "authors": [
+        "Juan Jose Rocha Espinoza",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2025,
+      "type": "article",
+      "venue": "Encuentros: Revista de Ciencias Humanas, Teoría Social y Pensamiento Crítico",
+      "publisher": null,
+      "volume": "25",
+      "pages": "466–479",
+      "impact": "SCOPUS (SJR)",
+      "url": "https://doi.org/10.5281/zenodo.17743742",
+      "doi": "10.5281/zenodo.17743742",
+      "isbn": null,
+      "issn": "2343-6131",
+      "status": "cvn",
+      "sourceRecords": [
+        7
+      ],
+      "authorNames": [
+        {
+          "given": "Juan Jose",
+          "family": "Rocha Espinoza"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-8",
+      "title": "Equidad educativa en el Ecuador después del COVID19: análisis crítico de acceso, inclusión y oportunidades",
+      "authors": [
+        "Juan Rocha Espinoza",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2025,
+      "type": "article",
+      "venue": "European Public & Social Innovation Review",
+      "publisher": null,
+      "volume": "11",
+      "pages": "1–18",
+      "impact": "SCOPUS (SJR)",
+      "url": "https://epsir.net/index.php/epsir/article/view/2110",
+      "doi": null,
+      "isbn": null,
+      "issn": "2529-9824",
+      "status": "cvn",
+      "sourceRecords": [
+        8
+      ],
+      "authorNames": [
+        {
+          "given": "Juan",
+          "family": "Rocha Espinoza"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-9",
+      "title": "Competencia Investigadora en la Educación: Desafíos y Oportunidades",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Brenda Boroel Cervantes",
+        "Gabriela de la Cruz"
+      ],
+      "year": 2024,
+      "type": "article",
+      "venue": "Revista ALTERIDAD",
+      "publisher": null,
+      "volume": "19",
+      "pages": "157–159",
+      "impact": "Emerging Sources Citation Index",
+      "url": "https://alteridad.ups.edu.ec/index.php/alteridad/announcement/view/116",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        9
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Brenda",
+          "family": "Boroel Cervantes"
+        },
+        {
+          "given": "Gabriela",
+          "family": "de la Cruz"
+        }
+      ]
+    },
+    {
+      "id": "pub-10",
+      "title": "¿Qué opinan las personas jóvenes sobre la violencia en la pareja adolescente? Un estudio cuantitativo desde un enfoque transcultural",
+      "authors": [
+        "Fatima Maria Lopez Garrido",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2024,
+      "type": "article",
+      "venue": "Pedagogía Social. Revista Interuniversitaria",
+      "publisher": null,
+      "volume": "45",
+      "pages": "45–62",
+      "impact": "SCOPUS (SJR)",
+      "url": "https://doi.org/10.7179/PSRI_2024.45.03",
+      "doi": "10.7179/PSRI_2024.45.03",
+      "isbn": null,
+      "issn": "1989-9742",
+      "status": "cvn",
+      "sourceRecords": [
+        10,
+        11
+      ],
+      "authorNames": [
+        {
+          "given": "Fatima Maria",
+          "family": "Lopez Garrido"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-12",
+      "title": "Práctica educativa informada por la evidencia: la competencia investigadora con apoyo de la inteligencia artificial desde el up-skilling",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Eva Olmedo",
+        "Maria Gracia Ballester Vila",
+        "Brenda Boroel Cervantes"
+      ],
+      "year": 2024,
+      "type": "article",
+      "venue": "Universitas Tarraconensis. Revista de Ciències de l’Educació",
+      "publisher": null,
+      "volume": "3",
+      "pages": "145–155",
+      "impact": null,
+      "url": "https://revistes.urv.cat/index.php/ute/article/view/3907",
+      "doi": null,
+      "isbn": null,
+      "issn": "1135-1438",
+      "status": "cvn",
+      "sourceRecords": [
+        12
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Eva",
+          "family": "Olmedo"
+        },
+        {
+          "given": "Maria Gracia",
+          "family": "Ballester Vila"
+        },
+        {
+          "given": "Brenda",
+          "family": "Boroel Cervantes"
+        }
+      ]
+    },
+    {
+      "id": "pub-133",
+      "title": "Exploring Educational Equity at the Intersection of Policy and Practice",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2024,
+      "type": "book",
+      "venue": null,
+      "publisher": "IgiGlobal",
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": "https://doi.org/10.4018/979-8-3693-1614-6",
+      "doi": "10.4018/979-8-3693-1614-6",
+      "isbn": "9798369316146",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        133
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-134",
+      "title": "La integración de la inteligencia artificial en la educación, su impacto pedagógico en la formación docente y su relación con el plagio inteligente en la Universidad de Castilla-La Mancha",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Maria Jose Galvan Bovaira",
+        "Natalia Hipolito Ruiz"
+      ],
+      "year": 2024,
+      "type": "book",
+      "venue": null,
+      "publisher": "Norte",
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": "https://integridadacademica.com/?pagina=informes-2024",
+      "doi": null,
+      "isbn": "978-84-18291-84-5",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        134
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Maria Jose",
+          "family": "Galvan Bovaira"
+        },
+        {
+          "given": "Natalia",
+          "family": "Hipolito Ruiz"
+        }
+      ]
+    },
+    {
+      "id": "pub-13",
+      "title": "Education policies in the context of the 2030 Agenda: Challenges when promoting more equitable education systems",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Gabriela de la Cruz",
+        "Nathanael Friant"
+      ],
+      "year": 2023,
+      "type": "article",
+      "venue": "Foro de Educación",
+      "publisher": "FAHRENHOUSE",
+      "volume": "23",
+      "pages": "1–4",
+      "impact": "SCOPUS (SJR)",
+      "url": "https://forodeeducacion.com/ojs/index.php/fde/issue/view/32",
+      "doi": null,
+      "isbn": null,
+      "issn": "1698-7799",
+      "status": "cvn",
+      "sourceRecords": [
+        13
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Gabriela",
+          "family": "de la Cruz"
+        },
+        {
+          "given": "Nathanael",
+          "family": "Friant"
+        }
+      ]
+    },
+    {
+      "id": "pub-14",
+      "title": "Possibilities and challenges in public policy for educational equity in Colombia from the Agenda 2030. «Todos Aprender» program",
+      "authors": [
+        "Mery Morales Javela",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2023,
+      "type": "article",
+      "venue": "Foro de Educación",
+      "publisher": null,
+      "volume": "21(1)",
+      "pages": "25–47",
+      "impact": "SCOPUS (SJR)",
+      "url": "https://doi.org/10.14516/fde.1085",
+      "doi": "10.14516/fde.1085",
+      "isbn": null,
+      "issn": "1698-7802",
+      "status": "cvn",
+      "sourceRecords": [
+        14
+      ],
+      "authorNames": [
+        {
+          "given": "Mery",
+          "family": "Morales Javela"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ],
+      "note": "Título, volumen y páginas confirmados con la publicación.",
+      "verificationURL": "https://forodeeducacion.com/ojs/index.php/fde/article/view/25"
+    },
+    {
+      "id": "pub-15",
+      "title": "El Despertar de la Inteligencia Artificial: Implicaciones para la Competencia Investigadora en Educación",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Eva Olmedo"
+      ],
+      "year": 2023,
+      "type": "divulgation",
+      "venue": "Aula Magna",
+      "publisher": null,
+      "volume": null,
+      "pages": "1–12",
+      "impact": null,
+      "url": "https://cuedespyd.hypotheses.org/13719",
+      "doi": null,
+      "isbn": null,
+      "issn": "2386-6705",
+      "status": "cvn",
+      "sourceRecords": [
+        15
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Eva",
+          "family": "Olmedo"
+        }
+      ]
+    },
+    {
+      "id": "pub-113",
+      "title": "Docentes de educación básica ante la COVID-19 en México: narrativas desde la experiencia profesional",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Gabriela de la Cruz"
+      ],
+      "year": 2023,
+      "type": "chapter",
+      "venue": "Contenidos del Neo-Humanismo del siglo XXI",
+      "publisher": "Tirant lo Blanc",
+      "volume": null,
+      "pages": "111–123",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": "9788418534584",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        113
+      ],
+      "note": "Enlace del CVN no coincide con el título del libro; pendiente de verificar.",
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Gabriela",
+          "family": "de la Cruz"
+        }
+      ]
+    },
+    {
+      "id": "pub-114",
+      "title": "La convivencia escolar en tiempos de Covid-19: aprendizajes para una educación promotora de equidad",
+      "authors": [
+        "Mery Morales",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2023,
+      "type": "chapter",
+      "venue": "Convivencia educativa en tiempos de pandemia",
+      "publisher": "Iberoamericana y Newton",
+      "volume": null,
+      "pages": "81–106",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": "9786078931859",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        114
+      ],
+      "authorNames": [
+        {
+          "given": "Mery",
+          "family": "Morales"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-135",
+      "title": "Formative and Shared Assessment to Promote Global University Learning",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Brenda Boroel Cervantes"
+      ],
+      "year": 2023,
+      "type": "book",
+      "venue": null,
+      "publisher": "IgiGlobal",
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": "https://www.igi-global.com/book/formative-shared-assessment-promote-global/284934",
+      "doi": null,
+      "isbn": "9781668435373",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        135
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Brenda",
+          "family": "Boroel Cervantes"
+        }
+      ]
+    },
+    {
+      "id": "pub-115",
+      "title": "La interacción comunicativa síncrona y su gestión en entornos virtuales con estudiantes de Educación Primaria",
+      "authors": [
+        "Maria Jose Galvan Bovaira",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2022,
+      "type": "chapter",
+      "venue": "Manifestaciones del humanismo en el siglo XXI. Manifestaciones",
+      "publisher": "Tirant lo Blanc",
+      "volume": null,
+      "pages": "243–255",
+      "impact": null,
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8795265",
+      "doi": null,
+      "isbn": "978-84-18614-21-7",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        115
+      ],
+      "authorNames": [
+        {
+          "given": "Maria Jose",
+          "family": "Galvan Bovaira"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-136",
+      "title": "COVID-19: Imperativo para el cambio",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Luis Jose Tosina Fernandez",
+        "Maria Jose Galvan Bovaira"
+      ],
+      "year": 2022,
+      "type": "book",
+      "venue": null,
+      "publisher": "TIRANT LO BLANCH",
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": "https://openalex.org/W7122475228",
+      "doi": null,
+      "isbn": "978-84-1853-454-6",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        136
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Luis Jose",
+          "family": "Tosina Fernandez"
+        },
+        {
+          "given": "Maria Jose",
+          "family": "Galvan Bovaira"
+        }
+      ]
+    },
+    {
+      "id": "pub-16",
+      "title": "La biblioteca de la universidad de Castilla-la Mancha como mediadora de la investigación y producción científica",
+      "authors": [
+        "Purificacion Sanchez Ciudad",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2021,
+      "type": "article",
+      "venue": "Bibliotecas. Anales de Investigación",
+      "publisher": null,
+      "volume": "17",
+      "pages": "16–27",
+      "impact": "SCOPUS (SJR)",
+      "url": "http://revistas.bnjm.cu/index.php/BAI/article/view/444",
+      "doi": null,
+      "isbn": null,
+      "issn": "0006-176X",
+      "status": "cvn",
+      "sourceRecords": [
+        16
+      ],
+      "authorNames": [
+        {
+          "given": "Purificacion",
+          "family": "Sanchez Ciudad"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-17",
+      "title": "An Evaluation of the Formative Experiences of Students Enrolled in Postgraduate Studies in Education: Case Study in Northern Mexico",
+      "authors": [
+        "Brenda Imelda Boroel",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2021,
+      "type": "article",
+      "venue": "Sustainability",
+      "publisher": "MDPI",
+      "volume": "13",
+      "pages": null,
+      "impact": "WOS (JCR)",
+      "url": "https://openalex.org/W3164123238",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        17
+      ],
+      "authorNames": [
+        {
+          "given": "Brenda",
+          "family": "Imelda Boroel"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-18",
+      "title": "Criterios de Evaluación del Sexenio de Investigación en el Subcampo 7.2 de Ciencias de la Educación en Estado Latente",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2021,
+      "type": "divulgation",
+      "venue": "Aula Magna 2.0",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        18
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-19",
+      "title": "Motivation and Evaluation in Education from the Sustainability Perspective: A Review of the Scientific Literature",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2021,
+      "type": "article",
+      "venue": "Sustainability",
+      "publisher": "MDPI",
+      "volume": "13",
+      "pages": "1–15",
+      "impact": "WOS (JCR)",
+      "url": "https://doi.org/10.3390/su13074047",
+      "doi": "10.3390/su13074047",
+      "isbn": null,
+      "issn": "2071-1050",
+      "status": "cvn",
+      "sourceRecords": [
+        19
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-116",
+      "title": "A Global Competence Approach to Teaching Development for Intercultural Education",
+      "authors": [
+        "Isabel Maria Gomez Barreto",
+        "Raquel Segura Fernandez",
+        "José Sánchez-Santamaría",
+        "Carlos Montoya Fernandez"
+      ],
+      "year": 2021,
+      "type": "chapter",
+      "venue": "Handbook of Research on Promoting Social Justice for Immigrants and Refugees Through Active Citizenship and Intercultural Education",
+      "publisher": "IGI GLOBAL",
+      "volume": null,
+      "pages": "268–287",
+      "impact": null,
+      "url": "https://www.igi-global.com/chapter/a-global-competence-approach-to-teaching-development-for-intercultural-education/282317",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        116
+      ],
+      "authorNames": [
+        {
+          "given": "Isabel Maria",
+          "family": "Gomez Barreto"
+        },
+        {
+          "given": "Raquel",
+          "family": "Segura Fernandez"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Carlos",
+          "family": "Montoya Fernandez"
+        }
+      ]
+    },
+    {
+      "id": "pub-117",
+      "title": "Retos de la equidad educativa en América Latina y el Caribe ante el COVID-19",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2021,
+      "type": "chapter",
+      "venue": "Retos y oportunidades en la educación, la docencia y la familia en tiempos de pandemia",
+      "publisher": "CRESUR - SEP GOBIERNO MEXICANO",
+      "volume": null,
+      "pages": "1–34",
+      "impact": null,
+      "url": "http://www.cresur.edu.mx/2019_/Libro_Retos_y_oportunidades.pdf#page=127",
+      "doi": null,
+      "isbn": "978-607-8671-70-0",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        117
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-20",
+      "title": "Un perfil más flexible del profesorado y de su evaluación: Actualización de criterios del ACADEMIA (ANECA) para Titular de Universidad",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Francisco M. Aliaga"
+      ],
+      "year": 2020,
+      "type": "divulgation",
+      "venue": "Aula Magna",
+      "publisher": null,
+      "volume": null,
+      "pages": "1–9",
+      "impact": null,
+      "url": "https://cuedespyd.hypotheses.org/files/2020/01/Aula-Magna-2.0.-_titular.pdf",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        20
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Francisco M.",
+          "family": "Aliaga"
+        }
+      ],
+      "note": "PDF del blog localizado; se completa la coautoría ausente en la importación CVN.",
+      "verificationURL": "https://cuedespyd.hypotheses.org/files/2020/01/Aula-Magna-2.0.-_titular.pdf"
+    },
+    {
+      "id": "pub-21",
+      "title": "University Students’ Perspectives on Reflective Learning: Psychometric Properties of the Eight-Cultural-Forces Scale",
+      "authors": [
+        "Isabel Maria Gomez Barreto",
+        "Enrique Merino Tejedor",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2020,
+      "type": "article",
+      "venue": "Sustainability",
+      "publisher": "SUSTAINABILITY",
+      "volume": "12(2)",
+      "pages": "1–14",
+      "impact": "WOS (JCR)",
+      "url": "https://www.mdpi.com/2071-1050/12/2/729",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        21
+      ],
+      "authorNames": [
+        {
+          "given": "Isabel Maria",
+          "family": "Gomez Barreto"
+        },
+        {
+          "given": "Enrique",
+          "family": "Merino Tejedor"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-22",
+      "title": "The Effects of Learning Contexts on the Development of Reflective Thinking in University Education: Design and Validation of a Questionnaire",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2020,
+      "type": "article",
+      "venue": "Sustainability",
+      "publisher": "MDPI",
+      "volume": "12",
+      "pages": null,
+      "impact": "WOS (JCR)",
+      "url": "https://www.mdpi.com/2071-1050/12/8/3298",
+      "doi": null,
+      "isbn": null,
+      "issn": "2071-1050",
+      "status": "cvn",
+      "sourceRecords": [
+        22,
+        25
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-23",
+      "title": "Conceptual Analysis of Influential Factors in the Motivation and Involvement of the University Student towards the Assessment in Physical Education",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2020,
+      "type": "article",
+      "venue": "Sustainability",
+      "publisher": "MDPI",
+      "volume": "12",
+      "pages": "1–14",
+      "impact": null,
+      "url": "https://www.mdpi.com/2071-1050/12/21/8842",
+      "doi": null,
+      "isbn": null,
+      "issn": "2071-1050",
+      "status": "cvn",
+      "sourceRecords": [
+        23,
+        24
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-118",
+      "title": "La formación en valores profesionales: estudio de significados en estudiantes universitarios",
+      "authors": [
+        "Brenda Boroel",
+        "José Sánchez-Santamaría",
+        "Andrea Berenice Hernandez"
+      ],
+      "year": 2020,
+      "type": "chapter",
+      "venue": "Educación exitosa para todos: estudios y prácticas en Educación Superior",
+      "publisher": "RES PUBLICA",
+      "volume": null,
+      "pages": "137–156",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": "978-607-8393-55-8",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        118
+      ],
+      "authorNames": [
+        {
+          "given": "Brenda",
+          "family": "Boroel"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Andrea",
+          "family": "Berenice Hernandez"
+        }
+      ]
+    },
+    {
+      "id": "pub-119",
+      "title": "Patrones interactivos para el desarrollo del lenguaje oral en Educación Infantil con el uso de TAC: Sinergias escuela - familia con el ClassDojo",
+      "authors": [
+        "Maria Jose Galvan Bovaira",
+        "José Sánchez-Santamaría",
+        "Maria Gracia Ballester Vila"
+      ],
+      "year": 2020,
+      "type": "chapter",
+      "venue": "Metodologías y herramientas inclusivas",
+      "publisher": "GRAO",
+      "volume": null,
+      "pages": "1–14",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        119,
+        124
+      ],
+      "note": "Registro 124 presenta el mismo título con año y paginación distintos; se conserva la referencia más completa (2020) para evitar duplicidad. Verificar edición.",
+      "authorNames": [
+        {
+          "given": "Maria Jose",
+          "family": "Galvan Bovaira"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Maria Gracia",
+          "family": "Ballester Vila"
+        }
+      ]
+    },
+    {
+      "id": "pub-27",
+      "title": "Social networks to promote motivation and learning in Higher Education from the student’s perspective",
+      "authors": [
+        "David HortigÜela",
+        "José Sánchez-Santamaría",
+        "Angel Perez Pueyo",
+        "Victor Abella"
+      ],
+      "year": 2019,
+      "type": "article",
+      "venue": "Innovations in Education and Teaching International",
+      "publisher": "TAYLOR FRANCIS",
+      "volume": "56",
+      "pages": "412–422",
+      "impact": "WOS (JCR)",
+      "url": "https://doi.org/10.1080/14703297.2019.1579665",
+      "doi": "10.1080/14703297.2019.1579665",
+      "isbn": null,
+      "issn": "1470-3297",
+      "status": "cvn",
+      "sourceRecords": [
+        27,
+        26
+      ],
+      "authorNames": [
+        {
+          "given": "David",
+          "family": "HortigÜela"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Angel",
+          "family": "Perez Pueyo"
+        },
+        {
+          "given": "Victor",
+          "family": "Abella"
+        }
+      ]
+    },
+    {
+      "id": "pub-28",
+      "title": "Sexenios de Investigación en el Subcampo 7.2 en la CNEAI: En qué punto estamos. Se ha avanzado o hay un camino de ida y vuelta a cuestiones por resolver?",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2019,
+      "type": "divulgation",
+      "venue": "Aula Magna 2.0",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        28
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-29",
+      "title": "El papel que desde las Revistas Científicas se da a las Redes Sociales: nuevas claves para la reflexión",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2019,
+      "type": "divulgation",
+      "venue": "Aula Magna 2.0",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        29
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-30",
+      "title": "Revistas Científicas de Educación en Redes Sociales y Científicas: presencia, frecuencia, tipo de información y usos",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2019,
+      "type": "divulgation",
+      "venue": "Aula Magna 2.0",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        30
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-120",
+      "title": "La enseñanza y evaluación de la competencia oral como competencia genérica en Educación Superior",
+      "authors": [
+        "Maria Jose Galvan Bovaira",
+        "José Sánchez-Santamaría",
+        "Maria Asuncion Manzanares Moya"
+      ],
+      "year": 2019,
+      "type": "chapter",
+      "venue": "Investigación e innovación en la Enseñanza Superior. Nuevos contextos, nuevas ideas",
+      "publisher": "OCTAEDRO",
+      "volume": null,
+      "pages": "173–183",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": "978-84-17667-23-8",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        120,
+        123
+      ],
+      "authorNames": [
+        {
+          "given": "Maria Jose",
+          "family": "Galvan Bovaira"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Maria Asuncion",
+          "family": "Manzanares Moya"
+        }
+      ]
+    },
+    {
+      "id": "pub-121",
+      "title": "Conducción de grupos escolares y estrategias para la mejora del proceso de enseñanza-aprendizaje",
+      "authors": [
+        "Brenda Imelda Boroel",
+        "José Sánchez-Santamaría",
+        "Miriam Alvarez"
+      ],
+      "year": 2019,
+      "type": "chapter",
+      "venue": "Los caminos de la práctica docente",
+      "publisher": "UNIVERSIDAD AUTONOMA DE NUEVA LEON",
+      "volume": null,
+      "pages": "85–98",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": "9786072711853",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        121
+      ],
+      "authorNames": [
+        {
+          "given": "Brenda",
+          "family": "Imelda Boroel"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Miriam",
+          "family": "Alvarez"
+        }
+      ]
+    },
+    {
+      "id": "pub-122",
+      "title": "Marco, características y retos actuales de la orientación educativa y profesional",
+      "authors": [
+        "Maria Asuncion Manzanares Moya",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2019,
+      "type": "chapter",
+      "venue": "Revisando los referentes de la Orientación. Orientación educativa y profesional en centros educativos",
+      "publisher": "INTEF - MINISTERIO DE EDUCACION Y FORMACION PROFESIONAL - LICENCIA CREATIVE COMMONS RECONOCIMIENTO NO COMERCIAL COMPARTIR IGUAL 3.0 .",
+      "volume": null,
+      "pages": "1–23",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        122
+      ],
+      "authorNames": [
+        {
+          "given": "Maria Asuncion",
+          "family": "Manzanares Moya"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-137",
+      "title": "Campos de investigación de vanguardia",
+      "authors": [
+        "Ana Gregorio",
+        "José Sánchez-Santamaría",
+        "Blanca Minguelez"
+      ],
+      "year": 2019,
+      "type": "book",
+      "venue": null,
+      "publisher": "PIRAMIDE",
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        137
+      ],
+      "authorNames": [
+        {
+          "given": "Ana",
+          "family": "Gregorio"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Blanca",
+          "family": "Minguelez"
+        }
+      ]
+    },
+    {
+      "id": "pub-138",
+      "title": "Research, Innovation and Teaching in Higher Education",
+      "authors": [
+        "Maria Jose Galvan Bovaira",
+        "Maria Asuncion Manzanares Moya",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2019,
+      "type": "book",
+      "venue": null,
+      "publisher": "FORUM INTERNACIONAL DE COMUNICACION Y RELACIONES PUBLICAS (FORUM XXI) - INDEXADO SCOPUS Y WOS",
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": "978-84-09-17044-9",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        138
+      ],
+      "authorNames": [
+        {
+          "given": "Maria Jose",
+          "family": "Galvan Bovaira"
+        },
+        {
+          "given": "Maria Asuncion",
+          "family": "Manzanares Moya"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-31",
+      "title": "Contribuciones de las revistas científicas a la identidad digital de los investigadores e investigadoras",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2018,
+      "type": "divulgation",
+      "venue": "Aula Magna 2.0",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        31,
+        39
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-32",
+      "title": "Evaluación formativa en la Universidad: Análisis de la producción científica del feedforward",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2018,
+      "type": "chapter",
+      "venue": "VV. AA.(Coords.), Adaptación al EEES: Trabajos de campo en las aulas y marco teórico",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        32,
+        40
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-33",
+      "title": "Fuente RSS: una aliada para la difusión y comunicación eficaz de las Revistas Cient íficas",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2018,
+      "type": "divulgation",
+      "venue": "Aula Magna 2.0",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        33,
+        41
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-34",
+      "title": "Función pedagógica de las rúbricas de evaluación en la promoción de procesos de aprendizaje exitoso en la educación superior",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2018,
+      "type": "chapter",
+      "venue": "Transforming education for a changing world",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        34
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-35",
+      "title": "Las Fake Metrics: No es oro todo lo que reluce o impacta",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2018,
+      "type": "divulgation",
+      "venue": "Aula Magna 2.0",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        35
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-36",
+      "title": "Successful education for all: Tutoring as a process of school support from the perspective of educational equity,Educación exitosa para todos: La tutoría como proceso de acompañamiento escolar desde la mirada de la equidad educativa",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2018,
+      "type": "article",
+      "venue": "Revista Fuentes",
+      "publisher": null,
+      "volume": "20",
+      "pages": null,
+      "impact": null,
+      "url": "https://doi.org/10.12795/revistafuentes.2018.v20.i2.06",
+      "doi": "10.12795/revistafuentes.2018.v20.i2.06",
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        36
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-37",
+      "title": "Concepciones de la justicia en la educación: construcción de un marco para el análisis",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2018,
+      "type": "article",
+      "venue": "Teoría de la Educación",
+      "publisher": null,
+      "volume": "30",
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        37,
+        38,
+        42
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-43",
+      "title": "Equidad y orientación en la Educación Secundaria",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2017,
+      "type": "other",
+      "venue": "Equidad y orientación en la Educación Secundaria",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        43
+      ],
+      "note": "Tipología requiere contraste; el CVN repite título como fuente.",
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-125",
+      "title": "Percepciones de los estudiantes acerca de la cultura de pensamiento para la construcción de los aprendizajes en la formación inicial de los maestros",
+      "authors": [
+        "Isabel Maria Gomez Barreto",
+        "José Sánchez-Santamaría",
+        "Naiara Bilbao"
+      ],
+      "year": 2017,
+      "type": "chapter",
+      "venue": "Retos docentes universitario como desafío curricular",
+      "publisher": "MC GRAW HILL EDUCATION",
+      "volume": null,
+      "pages": "219–228",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": "9788448612696",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        125
+      ],
+      "authorNames": [
+        {
+          "given": "Isabel Maria",
+          "family": "Gomez Barreto"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Naiara",
+          "family": "Bilbao"
+        }
+      ]
+    },
+    {
+      "id": "pub-126",
+      "title": "FUNCIÓN PEDAGÓGICA Y NORMATIVA DE LOS TRABAJOS FIN DE GRADO (TFG) Y FIN DE MASTER (TFM) EN CIENCIAS E INGENIERÍAS AGRARIAS Y AMBIENTALES: APLICACIÓN DE UN MODELO PARA LA ORGANIZACIÓN DE LA ACCIÓN TUTORIAL Y LA EVALUACIÓN",
+      "authors": [
+        "Francisco Antonio Garcia Morote",
+        "Vidal Montoro Angulo",
+        "Pelayo Acevedo Lavandera",
+        "Roxana Triguero Ocaña",
+        "Maria de los angeles Risalde",
+        "Jose Francisco Ruiz Fons",
+        "Maria Isabel Garcia Fernandez de Mera",
+        "Manuel Eloy Ortiz Santaliestra",
+        "David Sanchez Ramos",
+        "Monica Martinez Haro",
+        "Sandra Diaz Sanchez",
+        "Margarita Maria Villar Rayo",
+        "Rafael Mateo Soria",
+        "Ricardo Manuel Gomez Ladron de Guevara",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2017,
+      "type": "chapter",
+      "venue": "FECIES 2017",
+      "publisher": "Asociación Española de Psicología Conductual (AEPC)",
+      "volume": null,
+      "pages": "31–39",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": "978-84-09-02096-6",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        126
+      ],
+      "authorNames": [
+        {
+          "given": "Francisco Antonio",
+          "family": "Garcia Morote"
+        },
+        {
+          "given": "Vidal",
+          "family": "Montoro Angulo"
+        },
+        {
+          "given": "Pelayo",
+          "family": "Acevedo Lavandera"
+        },
+        {
+          "given": "Roxana",
+          "family": "Triguero Ocaña"
+        },
+        {
+          "given": "Maria de los",
+          "family": "angeles Risalde"
+        },
+        {
+          "given": "Jose Francisco",
+          "family": "Ruiz Fons"
+        },
+        {
+          "given": "Maria Isabel Garcia Fernandez",
+          "family": "de Mera"
+        },
+        {
+          "given": "Manuel Eloy",
+          "family": "Ortiz Santaliestra"
+        },
+        {
+          "given": "David",
+          "family": "Sanchez Ramos"
+        },
+        {
+          "given": "Monica",
+          "family": "Martinez Haro"
+        },
+        {
+          "given": "Sandra",
+          "family": "Diaz Sanchez"
+        },
+        {
+          "given": "Margarita Maria",
+          "family": "Villar Rayo"
+        },
+        {
+          "given": "Rafael",
+          "family": "Mateo Soria"
+        },
+        {
+          "given": "Ricardo Manuel Gomez Ladron",
+          "family": "de Guevara"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-44",
+      "title": "Aplicaciones de la tutoría y la evaluación para activar competencias en los Trabajos Fin de Grado y de Máster",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2016,
+      "type": "chapter",
+      "venue": "A. Mateo y A. Manzanares (coords.), Mejores maestros, mejores educadores. Málaga: Aljibe",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        44,
+        46
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-49",
+      "title": "Balance y perspectivas de la formación del profesorado en TIC",
+      "authors": [
+        "Pablo Sanchez Antolin",
+        "José Sánchez-Santamaría",
+        "Francisco Javier Ramos Pardo"
+      ],
+      "year": 2015,
+      "type": "article",
+      "venue": "Cuadernos de Pedagogía",
+      "publisher": null,
+      "volume": "462",
+      "pages": "56–60",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": "0210-0630",
+      "status": "cvn",
+      "sourceRecords": [
+        49,
+        47,
+        51
+      ],
+      "authorNames": [
+        {
+          "given": "Pablo",
+          "family": "Sanchez Antolin"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Francisco Javier",
+          "family": "Ramos Pardo"
+        }
+      ]
+    },
+    {
+      "id": "pub-50",
+      "title": "2.4. EDUCACIÓN SOCIAL DESDE LOS SERVICIOS SOCIALES DE ATENCIÓN PRIMARIA",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2015,
+      "type": "chapter",
+      "venue": "La educación social como acción transformadora: reflexiones y experiencias desde ámbitos de intervención profesional",
+      "publisher": null,
+      "volume": "149",
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        50
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-52",
+      "title": "Educational policy evaluation from Informed-Policy: Theoretical-methodological issues and current challenges",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2015,
+      "type": "article",
+      "venue": "FORO DE EDUCACION",
+      "publisher": "FAHRENHOUSE",
+      "volume": "13",
+      "pages": null,
+      "impact": null,
+      "url": "https://doi.org/10.14516/FDE.2015.013.019.017",
+      "doi": "10.14516/FDE.2015.013.019.017",
+      "isbn": null,
+      "issn": "1698-7799",
+      "status": "cvn",
+      "sourceRecords": [
+        52,
+        48,
+        53
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-54",
+      "title": "La evaluación por competencias como aprendizaje y mejora de la docencia universitaria",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2015,
+      "type": "article",
+      "venue": "@ tic. revista dinnovació educativa",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        54
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-127",
+      "title": "Educación Social como Cooperación al Desarrollo: Aprender a Aprender y Aprender a Vivir Juntos",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Natalia Hipolito Ruiz"
+      ],
+      "year": 2015,
+      "type": "chapter",
+      "venue": "La educación social como acción transformadora: reflexiones y experiencias desde distintos ámbitos de intervención profesional",
+      "publisher": "UCLM",
+      "volume": null,
+      "pages": "103–120",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": "978-84-9044-165-7",
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        127
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Natalia",
+          "family": "Hipolito Ruiz"
+        }
+      ]
+    },
+    {
+      "id": "pub-139",
+      "title": "La educación social como acción transformadora: reflexiones y experiencias desde distintos ámbitos de intervención profesional",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Francisco Javier Ramos Pardo"
+      ],
+      "year": 2015,
+      "type": "book",
+      "venue": null,
+      "publisher": "EDICIONES UNIVERSIDAD DE CASTILLA-LA MANCHA",
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        139
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Francisco Javier",
+          "family": "Ramos Pardo"
+        }
+      ]
+    },
+    {
+      "id": "pub-56",
+      "title": "Desarrollando el éxito educativo para todos: reflexiones, propuestas y retos conceptuales en torno a la equidad educativa",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2014,
+      "type": "article",
+      "venue": "REICE. Revista Electrónica Iberoamericana sobre Calidad, Eficacia y Cambio en Educación",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        56,
+        57
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-59",
+      "title": "Equidad educativa: diseño y validación de una guía para evaluar la contribución de los departamentos de orientación a la promoción de la equidad",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2014,
+      "type": "thesis",
+      "venue": "Universidad de Castilla-La Mancha",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        59,
+        67
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-62",
+      "title": "PRESENTACIÓN DEL MONOGRÁFICO: Equidad y calidad en la Universidad desde una perspectiva internacional: Investigaciones, estudios y experiencias",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2014,
+      "type": "article",
+      "venue": "REDU. Revista de Docencia Universitaria",
+      "publisher": null,
+      "volume": "12",
+      "pages": null,
+      "impact": null,
+      "url": "https://openalex.org/W1575254326",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        62,
+        58
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-68",
+      "title": "Formación continua y competencia digital docente: el caso de la comunidad de Madrid",
+      "authors": [
+        "Pablo Sanchez Antolin",
+        "Francisco Javier Ramos Pardo",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2014,
+      "type": "article",
+      "venue": "Revista Iberoaméricana de Educación",
+      "publisher": null,
+      "volume": "65",
+      "pages": "91–110",
+      "impact": null,
+      "url": "http://www.rieoei.org/rie65a05.pdf",
+      "doi": null,
+      "isbn": null,
+      "issn": "1022-6508",
+      "status": "cvn",
+      "sourceRecords": [
+        68,
+        61
+      ],
+      "authorNames": [
+        {
+          "given": "Pablo",
+          "family": "Sanchez Antolin"
+        },
+        {
+          "given": "Francisco Javier",
+          "family": "Ramos Pardo"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-69",
+      "title": "Monográfico: Equidad ,Calidad y Docencia Universitaria",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Sonia Morales Calvo",
+        "Clementina Nogueira"
+      ],
+      "year": 2014,
+      "type": "other",
+      "venue": "REDU.Revista de Docencia Universitaria",
+      "publisher": null,
+      "volume": "12,2",
+      "pages": "1–150",
+      "impact": null,
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4845293",
+      "doi": null,
+      "isbn": null,
+      "issn": "1887-4592",
+      "status": "cvn",
+      "sourceRecords": [
+        69
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Sonia",
+          "family": "Morales Calvo"
+        },
+        {
+          "given": "Clementina",
+          "family": "Nogueira"
+        }
+      ]
+    },
+    {
+      "id": "pub-70",
+      "title": "Desarrollando competencias de investigación a través de metodologías activas en un entorno B-learning",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Sonia Morales Calvo"
+      ],
+      "year": 2014,
+      "type": "article",
+      "venue": "Contextos educativos: Revista de educación",
+      "publisher": null,
+      "volume": "17",
+      "pages": "23–44",
+      "impact": null,
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4690164",
+      "doi": null,
+      "isbn": null,
+      "issn": "1575-023X",
+      "status": "cvn",
+      "sourceRecords": [
+        70,
+        55,
+        63,
+        66
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Sonia",
+          "family": "Morales Calvo"
+        }
+      ]
+    },
+    {
+      "id": "pub-71",
+      "title": "Tendencias internacionales sobre equidad educativa desde la perspectiva del cambio educativo",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Maria Asuncion Manzanares Moya"
+      ],
+      "year": 2014,
+      "type": "article",
+      "venue": "REDIE: Revista Electrónica de Investigación Educativa",
+      "publisher": null,
+      "volume": "16",
+      "pages": "12–28",
+      "impact": null,
+      "url": "http://redie.uabc.mx/index.php/redie/article/view/472",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        71,
+        60,
+        64,
+        65
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Maria Asuncion",
+          "family": "Manzanares Moya"
+        }
+      ]
+    },
+    {
+      "id": "pub-72",
+      "title": "University teaching with the support of Virtual Learning Environments (VLE)",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Sonia Morales Calvo"
+      ],
+      "year": 2013,
+      "type": "article",
+      "venue": "Digital Education Review",
+      "publisher": null,
+      "volume": "21",
+      "pages": "33–44",
+      "impact": null,
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3941884",
+      "doi": null,
+      "isbn": null,
+      "issn": "2013-9144",
+      "status": "cvn",
+      "sourceRecords": [
+        72,
+        87
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Sonia",
+          "family": "Morales Calvo"
+        }
+      ]
+    },
+    {
+      "id": "pub-73",
+      "title": "Estudio descriptivo sobre los servicios de orientación para el empleo en Navarra",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Jose Luis Garcia Hernandez"
+      ],
+      "year": 2013,
+      "type": "article",
+      "venue": "Revista Española de Orientación y Psicopedagogía",
+      "publisher": null,
+      "volume": "2",
+      "pages": "37–57",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        73,
+        77,
+        78
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Jose Luis",
+          "family": "Garcia Hernandez"
+        }
+      ]
+    },
+    {
+      "id": "pub-74",
+      "title": "La orientación profesional en los servicios sociales municipales: propuesta de una unidad para inmigrantes en exclusión social",
+      "authors": [
+        "Beatriz Garcia Gomez",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2013,
+      "type": "article",
+      "venue": "Revista Española de Orientación y Psicopedagogía",
+      "publisher": null,
+      "volume": "2",
+      "pages": "126–137",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        74,
+        75,
+        76,
+        81
+      ],
+      "authorNames": [
+        {
+          "given": "Beatriz",
+          "family": "Garcia Gomez"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-80",
+      "title": "La equidad educativa: evidencia teórica y empírica disponible sobre su relación con la igualdad, la calidad y la excelencia",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2013,
+      "type": "chapter",
+      "venue": "Investigación e Innovación Educativa al Servicio de Instituciones y Comunidades Globales, Plurales y Diversas",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        80
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-82",
+      "title": "Paradigmas de investigación educativa: de las leyes subyacentes a la modernidad reflexiva",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2013,
+      "type": "article",
+      "venue": "Entelequia: revista interdisciplinar",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        82
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-84",
+      "title": "Sensing/Thinking the South: cooperation for development and education",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2013,
+      "type": "review",
+      "venue": "Cultura Y Educacion",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": "https://doi.org/10.1174/113564013806309046",
+      "doi": "10.1174/113564013806309046",
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        84
+      ],
+      "note": "Posible reseña importada; revisar título y autoría.",
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-85",
+      "title": "The perspective of the professionals in understanding and articulating responses to the Early School Leaving (ESL)",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2013,
+      "type": "article",
+      "venue": "Profesorado, Revista de Currículum y Formación del Profesorado",
+      "publisher": null,
+      "volume": "17",
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        85,
+        86
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-128",
+      "title": "Herramientas de Gestión y seguimiento en el Practicum de Educación Social de la Universidad de Castilla la Mancha",
+      "authors": [
+        "Sonia Morales Calvo",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2013,
+      "type": "chapter",
+      "venue": "El practicum como experiencia de aprendizaje en educación social.: Propuestas para su desarrollo: planificación, tutoría docente y proyección social /",
+      "publisher": "UNIVERSITAS",
+      "volume": null,
+      "pages": "263–275",
+      "impact": null,
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4972043",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        128
+      ],
+      "authorNames": [
+        {
+          "given": "Sonia",
+          "family": "Morales Calvo"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-97",
+      "title": "Una experiencia docente sobre como aprender a investigar en Educación Social: diseño y desarrollo de proyectos de investigación socioeducativa",
+      "authors": [
+        "Sonia Morales Calvo",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2012,
+      "type": "article",
+      "venue": "Enseñanza & Teaching",
+      "publisher": null,
+      "volume": "30",
+      "pages": "181–204",
+      "impact": null,
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4092562",
+      "doi": null,
+      "isbn": null,
+      "issn": "0212-5374",
+      "status": "cvn",
+      "sourceRecords": [
+        97
+      ],
+      "authorNames": [
+        {
+          "given": "Sonia",
+          "family": "Morales Calvo"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-98",
+      "title": "El e-portafolio en la docencia universitaria: perceciones de los estudiantes y carga de trabajo",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2012,
+      "type": "article",
+      "venue": "Revista Electrónica de Investigación y Docencia",
+      "publisher": null,
+      "volume": "7",
+      "pages": "31–50",
+      "impact": null,
+      "url": "http://www.ujaen.es/revista/reid/revista/n7/REID7art2.pdf",
+      "doi": null,
+      "isbn": null,
+      "issn": "1989-2446",
+      "status": "cvn",
+      "sourceRecords": [
+        98,
+        89
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-99",
+      "title": "Del concepto a las estructuras: Implicaciones organizativas del enfoque de competencias en educación",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2012,
+      "type": "article",
+      "venue": "Bordon. Revista de Pedagogía",
+      "publisher": null,
+      "volume": "64 (1)",
+      "pages": "127–140",
+      "impact": null,
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3877975",
+      "doi": null,
+      "isbn": null,
+      "issn": "0210-5934",
+      "status": "cvn",
+      "sourceRecords": [
+        99,
+        90,
+        91
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-100",
+      "title": "La dimensión pedagógica de la evaluación por competencias y la promoción del desarrollo profesional en el estudiante universitario",
+      "authors": [
+        "María Asunción Manzanares Moya",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2012,
+      "type": "article",
+      "venue": "Revista Iberoamericana de Evaluación Educativa",
+      "publisher": null,
+      "volume": "5(1)",
+      "pages": "186–202",
+      "impact": null,
+      "url": "https://agora.edu.es/servlet/articulo?codigo=4524693",
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        100,
+        93
+      ],
+      "note": "Registro 93 agrupado con 100 tras localizar la referencia y confirmar coincidencia de autoría, revista y año.",
+      "authorNames": [
+        {
+          "given": "María Asunción",
+          "family": "Manzanares Moya"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ],
+      "verificationURL": "https://agora.edu.es/servlet/articulo?codigo=4524693"
+    },
+    {
+      "id": "pub-101",
+      "title": "Usos pedagógicos de moodle en la docencia universitaria desde la perspectiva de los estudiantes",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Pablo Sanchez Antolin",
+        "Francisco Javier Ramos Pardo"
+      ],
+      "year": 2012,
+      "type": "article",
+      "venue": "Revista Iberoamericana de Educación",
+      "publisher": null,
+      "volume": "60",
+      "pages": "15–38",
+      "impact": null,
+      "url": "http://www.rieoei.org/rie60a01.pdf",
+      "doi": null,
+      "isbn": null,
+      "issn": "1022-6508",
+      "status": "cvn",
+      "sourceRecords": [
+        101,
+        88,
+        103
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Pablo",
+          "family": "Sanchez Antolin"
+        },
+        {
+          "given": "Francisco Javier",
+          "family": "Ramos Pardo"
+        }
+      ]
+    },
+    {
+      "id": "pub-102",
+      "title": "Orientación profesional a inmigrantes desde el principio de equidad social",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2012,
+      "type": "article",
+      "venue": "Revista de Docencia e Investigación",
+      "publisher": null,
+      "volume": null,
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        102
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-129",
+      "title": "The students perspective: teaching usages of moodle at university",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Francisco Javier Ramos Pardo",
+        "Pablo Sanchez Antolin"
+      ],
+      "year": 2012,
+      "type": "proceedings",
+      "venue": "ICERI 2012",
+      "publisher": "INTERNATIONAL ASSOCIATION OF TECHNOLOGY, EDUCATION AND DEVELOPMENT",
+      "volume": null,
+      "pages": "2968–2973",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        129,
+        95,
+        96
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Francisco Javier",
+          "family": "Ramos Pardo"
+        },
+        {
+          "given": "Pablo",
+          "family": "Sanchez Antolin"
+        }
+      ]
+    },
+    {
+      "id": "pub-130",
+      "title": "Impacto, difusión y conocimiento de la investigación en Pedagogía Social: un estudio cienciométrico en bases de datos internacionales",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Francisco Javier Ramos Pardo",
+        "Pablo Sanchez Antolin"
+      ],
+      "year": 2012,
+      "type": "chapter",
+      "venue": "La Pedagogía Social en la Universidad. Investigación, formación y compromiso social",
+      "publisher": "NAU LIBRES",
+      "volume": null,
+      "pages": "57–68",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        130
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Francisco Javier",
+          "family": "Ramos Pardo"
+        },
+        {
+          "given": "Pablo",
+          "family": "Sanchez Antolin"
+        }
+      ]
+    },
+    {
+      "id": "pub-131",
+      "title": "La equidad educativa: dilemas, controversias e implicaciones para garantizar el éxito educativo para todos",
+      "authors": [
+        "José Sánchez-Santamaría",
+        "Maria Asuncion Manzanares Moya"
+      ],
+      "year": 2012,
+      "type": "chapter",
+      "venue": "A. Manzanares Moya (Coord.), Temas educativos en el punto de mira",
+      "publisher": "WOLTERS KLUWER",
+      "volume": null,
+      "pages": "49–75",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        131,
+        94
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        },
+        {
+          "given": "Maria Asuncion",
+          "family": "Manzanares Moya"
+        }
+      ]
+    },
+    {
+      "id": "pub-104",
+      "title": "Evaluación de los aprendizajes universitarios: una comparación sobre sus posibilidades en el espacio europeo de educación superior",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2011,
+      "type": "article",
+      "venue": "Revista de Formación e Innovación Educativa Universitaria",
+      "publisher": null,
+      "volume": "4 (1)",
+      "pages": "40–54",
+      "impact": null,
+      "url": "http://webs.uvigo.es/refiedu/Refiedu/Vol4_1/Refiedu_4.1.4.pdf",
+      "doi": null,
+      "isbn": null,
+      "issn": "1989-0257",
+      "status": "cvn",
+      "sourceRecords": [
+        104
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-105",
+      "title": "Una mirada renovada a los mapas conceptuales: una propuesta basada en conectores lógicos para materias de metodología de investigación educativa",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2011,
+      "type": "article",
+      "venue": "Revista Iberoamericana de Educación / Revista Ibero-americana de Educação",
+      "publisher": null,
+      "volume": "56/3",
+      "pages": "1–10",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": "1681-5653",
+      "status": "cvn",
+      "sourceRecords": [
+        105
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-106",
+      "title": "La competencia emocional en la escuela",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2011,
+      "type": "article",
+      "venue": "ENSAYOS, Revista de la Facultad de Educación de Albacete",
+      "publisher": null,
+      "volume": "25",
+      "pages": "79–96",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        106
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-107",
+      "title": "Educar las emociones en la ESO",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2011,
+      "type": "article",
+      "venue": "Quaderns digitals",
+      "publisher": null,
+      "volume": "66",
+      "pages": "1–10",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": "1575-9393",
+      "status": "cvn",
+      "sourceRecords": [
+        107
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-108",
+      "title": "Evaluar la equidad de los sistemas educativos: consideraciones teórico-metodológicas para el desarrollo de un modelo de evaluación dimensional",
+      "authors": [
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2011,
+      "type": "article",
+      "venue": "Revista Docencia e Investigación",
+      "publisher": null,
+      "volume": "21",
+      "pages": null,
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": "1133-9926",
+      "status": "cvn",
+      "sourceRecords": [
+        108
+      ],
+      "authorNames": [
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-109",
+      "title": "Un modelo explicativo para el desarrollo de la competencia oral desde la competencia emocional en la educación secundaria obligatoria",
+      "authors": [
+        "Roberto Martinez Mateo",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2011,
+      "type": "article",
+      "venue": "Encuentro. Revista de Investigación e Innovación en la clase de idiomas",
+      "publisher": null,
+      "volume": "20",
+      "pages": "55–67",
+      "impact": null,
+      "url": "http://encuentrojournal.org/textcit.php?textdisplay=430",
+      "doi": null,
+      "isbn": null,
+      "issn": "1989-0796",
+      "status": "cvn",
+      "sourceRecords": [
+        109
+      ],
+      "authorNames": [
+        {
+          "given": "Roberto",
+          "family": "Martinez Mateo"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    },
+    {
+      "id": "pub-132",
+      "title": "La pregunta de investigación como estímulo del proceso de enseñanza y aprendizaje en las asignatura de métodos de investigación",
+      "authors": [
+        "Sonia Morales Calvo",
+        "José Sánchez-Santamaría"
+      ],
+      "year": 2011,
+      "type": "chapter",
+      "venue": "Materiales y Estrategias de apoyo para el título de grado",
+      "publisher": "UNIVERSIDAD DE CASTILLA LA MANCHA",
+      "volume": null,
+      "pages": "149–162",
+      "impact": null,
+      "url": null,
+      "doi": null,
+      "isbn": null,
+      "issn": null,
+      "status": "cvn",
+      "sourceRecords": [
+        132
+      ],
+      "authorNames": [
+        {
+          "given": "Sonia",
+          "family": "Morales Calvo"
+        },
+        {
+          "given": "José",
+          "family": "Sánchez-Santamaría"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "congress-1",
+      "type": "congress",
+      "title": "La Ética en la Investigación Asistida por Inteligencia Artificial: Autoría y Originalidad",
+      "event": "VII Conferencia Interuniversitaria de In IA y Plagio Inteligente: impacto pedagógico en la formación docente",
+      "mode": "keynote",
+      "participation": "Participativo - Ponencia invitada/ Keynote",
+      "city": "A Coruña",
+      "country": "España",
+      "date": "2024-10-25",
+      "scope": "Internacional no UE",
+      "sourceRecord": 1
+    },
+    {
+      "id": "congress-2",
+      "type": "congress",
+      "title": "Against personalized learning: the use of IA in tutoring",
+      "event": "Conferende on the role of IA in Higher Education: Challenges and Opportunities for Student Success - HIST European Project",
+      "mode": "keynote",
+      "participation": "Participativo - Ponencia invitada/ Keynote",
+      "city": "Valladolid",
+      "country": "España",
+      "date": "2024-10-01",
+      "scope": "Internacional no UE",
+      "sourceRecord": 2
+    },
+    {
+      "id": "congress-3",
+      "type": "congress",
+      "title": "La competencia comunicativa oral y profesionales competentes en intervención psicoeducativa en sociedades líquidas",
+      "event": "1er Congreso Internacional de Formación en la Práctica de la Psicología",
+      "mode": "keynote",
+      "participation": "Participativo - Ponencia invitada/ Keynote",
+      "city": "Ciudad de México",
+      "country": "México",
+      "date": "2023-10-06",
+      "scope": "Internacional no UE",
+      "sourceRecord": 3
+    },
+    {
+      "id": "congress-4",
+      "type": "congress",
+      "title": "La violencia de género en las relaciones de pareja entre menores",
+      "event": "Jornadas Igualdad frente a Violencia contra las Mujeres. Menores frente a las distintas formas de violencia sobre la mujer: víctimas, agresores y espectadores",
+      "mode": "keynote",
+      "participation": "Participativo - Ponencia invitada/ Keynote",
+      "city": "Toledo",
+      "country": "España",
+      "date": "2023-10-03",
+      "scope": "Autonómica",
+      "sourceRecord": 4
+    },
+    {
+      "id": "congress-5",
+      "type": "congress",
+      "title": "Evaluar la equidad educativa desde la Agenda 2030: lecciones aprendidas, tensiones y retos pendientes para una educación exitosa para todos",
+      "event": "Seminario Internacional Evaluación Educativa",
+      "mode": "keynote",
+      "participation": "Participativo - Ponencia invitada/ Keynote",
+      "city": "Ciudad de México",
+      "country": "México",
+      "date": "2023-05-15",
+      "scope": "Internacional no UE",
+      "sourceRecord": 5
+    },
+    {
+      "id": "congress-6",
+      "type": "congress",
+      "title": "Aprendemos “ENTER” Culturas 2.0. La evolución hacia una educación intercultural contra el racismo",
+      "event": "XV Jornadas Científicas de Difusión de la Investigación (18ª Edición del Seminario Permanente)",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Cuenca",
+      "country": "España",
+      "date": "2022-12-15",
+      "scope": "Autonómica",
+      "sourceRecord": 6
+    },
+    {
+      "id": "outreach-1",
+      "type": "outreach",
+      "title": "Práctica reflexiva y desarrollo profesional docente en la agenda 2030",
+      "event": "6º Coloquio Internacional e Interuniversitario de Formación en la Práctica Psicológica",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Ciudad de México",
+      "country": "México",
+      "date": "2022-10-15",
+      "scope": "Nacional",
+      "sourceRecord": 1
+    },
+    {
+      "id": "congress-7",
+      "type": "congress",
+      "title": "Evaluar la equidad educativa desde la Agenda 2030: lecciones aprendidas, tensiones y retos pendientes para una educación exitosa para todos",
+      "event": "Seminario Internacional Evaluación Educativa UABC",
+      "mode": "keynote",
+      "participation": "Participativo - Ponencia invitada/ Keynote",
+      "city": "Ensenada",
+      "country": "México",
+      "date": "2022-05-01",
+      "scope": "Internacional no UE",
+      "sourceRecord": 7
+    },
+    {
+      "id": "congress-8",
+      "type": "congress",
+      "title": "Dimensiones éticas para una práctica reflexiva transformadora desde la agenda 2030",
+      "event": "Jornadas de Docencia en la Educación Media Superior",
+      "mode": "keynote",
+      "participation": "Participativo - Ponencia invitada/ Keynote",
+      "city": "Ciudad de México",
+      "country": "México",
+      "date": "2022-02-26",
+      "scope": "Nacional",
+      "sourceRecord": 8
+    },
+    {
+      "id": "congress-9",
+      "type": "congress",
+      "title": "Aprendemos “ENTER” culturas. Una comunidad de aprendizaje profesional intercultural para el fomento de la competencia global e intercultural",
+      "event": "XIV Jornadas Científicas de Difusión de la Investigación (17ª Edición del Seminario Permanente)",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Cuenca",
+      "country": "España",
+      "date": "2021-12-16",
+      "scope": "Autonómica",
+      "sourceRecord": 9
+    },
+    {
+      "id": "outreach-2",
+      "type": "outreach",
+      "title": "Capital profesional y la educación informada por la evidencia en lineamiento con los retos de la escuela para la transformación social",
+      "event": "8° Congreso de Educación Inclusiva y Familia",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Chiapas",
+      "country": "México",
+      "date": "2021-12-03",
+      "scope": "Nacional",
+      "sourceRecord": 2
+    },
+    {
+      "id": "outreach-3",
+      "type": "outreach",
+      "title": "Inclusión y equidad en el aula: estrategias para la mejora educativa",
+      "event": "8º Congreso Internacional de Educación Inclusiva y Familia",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Chiapas",
+      "country": "México",
+      "date": "2021-12-02",
+      "scope": "Nacional",
+      "sourceRecord": 3
+    },
+    {
+      "id": "outreach-4",
+      "type": "outreach",
+      "title": "Re/Framing Educational Equity as Promotion of Successful Educational Processes for All",
+      "event": "Re/framing Educational Equity: An international collaboration",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Glasgow",
+      "country": "Reino Unido",
+      "date": "2021-09-03",
+      "scope": "Nacional",
+      "sourceRecord": 4
+    },
+    {
+      "id": "outreach-5",
+      "type": "outreach",
+      "title": "An Equity Gap in Education Policy for Quality in the ‘Todos Aprender’ Program (Colombia): Lessons to Be Learned",
+      "event": "Re/framing Educational Equity: An international collaboration",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Glasgow",
+      "country": "Reino Unido",
+      "date": "2021-09-02",
+      "scope": "Nacional",
+      "sourceRecord": 5
+    },
+    {
+      "id": "outreach-6",
+      "type": "outreach",
+      "title": "El modelo de acción transformadora diseñado para el desarrollo del sistema de prácticas curriculares profesionales de calidad con equidad",
+      "event": "Buena orientación, buena elección: II Congreso Internacional de Orientación Universitaria",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Valladolid",
+      "country": "España",
+      "date": "2021-09-01",
+      "scope": "Nacional",
+      "sourceRecord": 6
+    },
+    {
+      "id": "outreach-7",
+      "type": "outreach",
+      "title": "Retos de la equidad educativa en el contexto de la crisis socio-sanitaria de la COVID-19",
+      "event": "7º Congreso de Educación Inclusiva y Familia",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Chiapas",
+      "country": "México",
+      "date": "2020-12-03",
+      "scope": "Nacional",
+      "sourceRecord": 7
+    },
+    {
+      "id": "outreach-8",
+      "type": "outreach",
+      "title": "La Pedagogía Waldorf: una educación para la vida y hacia la libertad",
+      "event": "Open Class - Jornada Internacional de Pedagogías Alternativas",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Madrid",
+      "country": "España",
+      "date": "2020-02-17",
+      "scope": "Unión Europea",
+      "sourceRecord": 8
+    },
+    {
+      "id": "outreach-9",
+      "type": "outreach",
+      "title": "Equidad e Interculturalidad para Promover Procesos Exitosos para Todos y Todas",
+      "event": "Jornada de Clausura y Sesión Plenaria: Equidad, Interculturalidad y Práctica Reflexiva para la Educación Intercultural",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Albacete",
+      "country": "España",
+      "date": "2020-02-14",
+      "scope": "Unión Europea",
+      "sourceRecord": 9
+    },
+    {
+      "id": "outreach-10",
+      "type": "outreach",
+      "title": "Rutinas de investigación en el aula: Observación e investigación-acción",
+      "event": "Observar y Transformar 2.0",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Toledo",
+      "country": "España",
+      "date": "2020-01-28",
+      "scope": "Unión Europea",
+      "sourceRecord": 10
+    },
+    {
+      "id": "outreach-11",
+      "type": "outreach",
+      "title": "Valores profesionales: Estudio de significados en estudiantes universitarios",
+      "event": "XV Congreso Nacional de Investigación Educativa",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Acapulco",
+      "country": "México",
+      "date": "2019-11-18",
+      "scope": "Nacional",
+      "sourceRecord": 11
+    },
+    {
+      "id": "outreach-12",
+      "type": "outreach",
+      "title": "Los indicadores de la competencia linguüística: la expresión oral en educación superior",
+      "event": "Congreso Internacional sobre Docencia Universitaria",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Madrid",
+      "country": "España",
+      "date": "2019-10-25",
+      "scope": "Nacional",
+      "sourceRecord": 12
+    },
+    {
+      "id": "outreach-13",
+      "type": "outreach",
+      "title": "Creando patrones interactivos para el desarrollo de la expresión oral en educación infantil: Sinergias de inclusión escuela-familia",
+      "event": "I Congreso Internacional de inclusión social y educativa: retos ante las dificultades comunicativas",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Bilbao",
+      "country": "España",
+      "date": "2019-10-25",
+      "scope": "Nacional",
+      "sourceRecord": 13
+    },
+    {
+      "id": "outreach-14",
+      "type": "outreach",
+      "title": "Percepciones y necesidades formativas en justicia social del estudiantado universitario",
+      "event": "Congreso Internacional sobre Docencia Universitaria",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Madrid",
+      "country": "España",
+      "date": "2019-10-24",
+      "scope": "Nacional",
+      "sourceRecord": 14
+    },
+    {
+      "id": "outreach-15",
+      "type": "outreach",
+      "title": "Formación continua del profesorado de Educación Media: la inclusión como principio articulador",
+      "event": "Primer Congreso Nacional de Educación Inclusiva",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Ciudad de México",
+      "country": "México",
+      "date": "2019-10-16",
+      "scope": "Nacional",
+      "sourceRecord": 15
+    },
+    {
+      "id": "outreach-16",
+      "type": "outreach",
+      "title": "Tendencias internacionales sobre equidad y justicia en educación.",
+      "event": "Seminario Internacional de Equidad y Justicia en la Nueva Escuela Mexicana",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Ciudad de México",
+      "country": "México",
+      "date": "2019-09-26",
+      "scope": "Nacional",
+      "sourceRecord": 16
+    },
+    {
+      "id": "outreach-17",
+      "type": "outreach",
+      "title": "Indicadores para evaluar la contribución de la equidad en educación",
+      "event": "Seminario Internacional Justicia Social, Inclusión y Equidad en la Educación",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Ciudad de México",
+      "country": "México",
+      "date": "2019-09-23",
+      "scope": "Nacional",
+      "sourceRecord": 17
+    },
+    {
+      "id": "outreach-18",
+      "type": "outreach",
+      "title": "Guidance as a quality factor: its contribution to equity in education.",
+      "event": "Congresso Internacional Envolvimento dos Alunos na Escola: Perspetivas da Psicologia e Educação (IIICIEAE)",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Lisboa",
+      "country": "Portugal",
+      "date": "2019-07-17",
+      "scope": "Nacional",
+      "sourceRecord": 18
+    },
+    {
+      "id": "congress-10",
+      "type": "congress",
+      "title": "SERVICIOS DE RED DE AIDIPE: 25 AÑOS AL SERVICIO DE LA INVESTIGACION EDUCATIVA",
+      "event": "XIX CONGRESO INTERNACIONAL DE INVESTIGACION EDUCATIVA- AIDIPE",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Madrid",
+      "country": "España",
+      "date": "2019-06-25",
+      "scope": "Nacional",
+      "sourceRecord": 10
+    },
+    {
+      "id": "congress-11",
+      "type": "congress",
+      "title": "RESEARCH ON EQUITY AT UNIVERSITY: DIMENSIONS FOR ANALYSING PRACTICES AIMED TO SUCCESSFUL EDUCATION FOR ALL",
+      "event": "ACCESS4ALL CONFERENCE",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Bérgamo",
+      "country": "Italia",
+      "date": "2016-09-27",
+      "scope": "Internacional no UE",
+      "sourceRecord": 11
+    },
+    {
+      "id": "congress-12",
+      "type": "congress",
+      "title": "POLITICAS Y RECURSOS DE MENORES EN CASTILLA-LA MANCHA: ACCION PEDAGOGICA, USO DE LAS TIC Y PROCESOS DE COORDINACION VINCULADOS CON LA EQUIDAD EDUCATIVA",
+      "event": "XXIX SEMINARIO INTERUNIVERSITARIO DE PEDAGOGIA SOCIAL",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Girona",
+      "country": "España",
+      "date": "2016-09-14",
+      "scope": "Internacional no UE",
+      "sourceRecord": 12
+    },
+    {
+      "id": "congress-13",
+      "type": "congress",
+      "title": "EDUCACION EXITOSA PARA TODOS Y TODAS: EVIDENCIAS Y PROPUESTAS PARA PROMOVER PROCESOS DE INVESTIGACION EDUCATIVA",
+      "event": "XVI CONGRESO NACIONAL Y VII IBEROAMERICANO DE PEDAGOGIA",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Madrid",
+      "country": "España",
+      "date": "2016-06-30",
+      "scope": "Internacional no UE",
+      "sourceRecord": 13
+    },
+    {
+      "id": "congress-14",
+      "type": "congress",
+      "title": "LA SENSIBILIZACION SOBRE CONFLICTOS ARMADOS DESDE LA EDUCACION PARA EL DESARROLLO Y LA EDUCACION SOCIAL",
+      "event": "III CONGRESO INTERNACIONAL DE ESTUDIOS DEL DESARROLLO",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Zaragoza",
+      "country": "España",
+      "date": "2016-06-30",
+      "scope": "Internacional no UE",
+      "sourceRecord": 14
+    },
+    {
+      "id": "congress-15",
+      "type": "congress",
+      "title": "MIXED METHODS APPROACH: POSIBILIDADES Y RETOS PARA LA INVESTIGACION EDUCATIVA",
+      "event": "CIMIE 2015 - CONGRESO INTERNACIONAL MULTIDISCIPLINAR DE INVESTIGACION EDUCATIVA",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Valencia",
+      "country": "España",
+      "date": "2015-07-15",
+      "scope": "Internacional no UE",
+      "sourceRecord": 15
+    },
+    {
+      "id": "congress-16",
+      "type": "congress",
+      "title": "EVALUACION POR COMPETENCIAS: REVISION SISTEMATICA SOBRE LA CUESTION EN EL CONTEXTO DE LA FORMACION INICIAL DE LOS PROFESIONALES DE LA EDUCACION",
+      "event": "XII FECIES. EVALUACION DE LA CALIDAD DE LA INVESTIGACION Y DE LA EDUCACION SUPERIOR",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Sevilla",
+      "country": "España",
+      "date": "2015-07-11",
+      "scope": "Internacional no UE",
+      "sourceRecord": 16
+    },
+    {
+      "id": "congress-17",
+      "type": "congress",
+      "title": "DISEÑO Y VALIDACION DE UN CUESTIONARIO SOBRE EL DESARROLLO DE COMPETENCIAS DE INVESTIGACION EDUCATIVAS",
+      "event": "CONGRESO NACIONAL / II INTERNACIONAL MODELOS DE INVESTIGACION EDUCATIVA DE LA ASOCIACION INTERUNIVERSITARIA DE INVESTIGACION PEDAGOGICA (AIDIPE)",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Alicante",
+      "country": "España",
+      "date": "2013-09-06",
+      "scope": "Internacional no UE",
+      "sourceRecord": 17
+    },
+    {
+      "id": "congress-18",
+      "type": "congress",
+      "title": "IMPACTO DIFUSION Y CONOCIMIENTO DE LA INVESTIGACION EN PEDAGOGIA SOCIAL: UN ESTUDIO CIENCIOMETRICO EN BASES DE DATOS INTERNACIONALES.",
+      "event": "XXV SEMINARIO INTERUNIVERSITARIO DE PEDAGOGIA SOCIAL. LA PEDAGOGIA SOCIAL EN LA UNIVERSIDAD. INVESTIGACION, FORMACION Y COMPROMISO SOCIAL.",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Talavera de la Reina",
+      "country": "España",
+      "date": "2012-11-29",
+      "scope": "Internacional no UE",
+      "sourceRecord": 18
+    },
+    {
+      "id": "congress-19",
+      "type": "congress",
+      "title": "THE STUDENTS PERSPECTIVE: TEACHING USAGES OF MOODLE AT UNIVERSITY",
+      "event": "5TH INTERNATIONAL CONFERENCE OF EDUCATION, RESEARCH AND INNOVATION",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Madrid",
+      "country": "España",
+      "date": "2012-11-19",
+      "scope": "Internacional no UE",
+      "sourceRecord": 19
+    },
+    {
+      "id": "congress-20",
+      "type": "congress",
+      "title": "RECURSOS TECNOLOGICOS FAVORECEDORES DE ENTORNOS VIRTUALES DE APRENDIZAJE",
+      "event": "XV CONGRESO NACIONAL Y I INTERNACIONAL SOBRE MODELOS DE INVESTIGACION EDUCATIVA. AIDIPE Y UNED",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Madrid",
+      "country": "España",
+      "date": "2011-09-21",
+      "scope": "Internacional no UE",
+      "sourceRecord": 20
+    },
+    {
+      "id": "congress-21",
+      "type": "congress",
+      "title": "CHALLENGES OF THE SPANISH GUIDANCES STRUCTURES IN THEIR PROGRESS TOWARDS AN INTEGRATED ACADEMIC AND PROFESSIONAL GUIDANCE SYSTEM",
+      "event": "EUROPEAN CONFERENCE ON EDUCATIONAL RESEARCH",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Berlín",
+      "country": "Alemania",
+      "date": "2011-09-15",
+      "scope": "Internacional no UE",
+      "sourceRecord": 21
+    },
+    {
+      "id": "congress-22",
+      "type": "congress",
+      "title": "DISEÑO Y VALIDACION DE INSTRUMENTOS PARA EVALUAR LA CONTRIBUCION DE LOS SISTEMAS DE ORIENTACION EDUCATIVA Y PROFESIONAL A LA EQUIDAD EN EDUCACION.",
+      "event": "I JORNADAS DOCTORALES. UNIVERSIDAD DE CASTILLA-LA MANCHA",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Ciudad Real",
+      "country": "España",
+      "date": "2011-02-02",
+      "scope": "Nacional",
+      "sourceRecord": 22
+    },
+    {
+      "id": "congress-23",
+      "type": "congress",
+      "title": "THE SCIENTIFIC MAPS IN HIGHER EDUCATION: A TOOL FOR THE CONSTRUCTIVE ALIGNMENT IN STATISTICAL",
+      "event": "ISSOLT 2010",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Liverpool",
+      "country": "Reino Unido",
+      "date": "2010-10-21",
+      "scope": "Internacional no UE",
+      "sourceRecord": 23
+    },
+    {
+      "id": "outreach-19",
+      "type": "outreach",
+      "title": "La selección de estrategias de evaluación y de evidencias de aprendizaje para la promoción del desarrollo del estudiante universitario a través de la evaluación por competencias.",
+      "event": "Congreso de la Red Iberoamericana de Investigadores sobre Evaluación de la Docencia",
+      "mode": "general",
+      "participation": "Divulgación (modalidad no especificada)",
+      "city": "Valencia",
+      "country": "España",
+      "date": "2010-09-22",
+      "scope": "Nacional",
+      "sourceRecord": 19
+    },
+    {
+      "id": "congress-24",
+      "type": "congress",
+      "title": "ENFOQUES DE EVALUACION SUPERFICIAL Y PROFUNDA EN LA EDUCACION SUPERIOR",
+      "event": "III COLOQUIO INTERNACIONAL SOBRE EVALUACION DE LA DOCENCIA",
+      "mode": "keynote",
+      "participation": "Participativo - Ponencia invitada/ Keynote",
+      "city": "Bogotá",
+      "country": "Colombia",
+      "date": "2010-09-12",
+      "scope": "Internacional no UE",
+      "sourceRecord": 24,
+      "note": "País corregido por incoherencia geográfica en el CVN."
+    },
+    {
+      "id": "congress-25",
+      "type": "congress",
+      "title": "CONTRIBUTIONS OF EDUCATIONAL AND VOCATIONAL GUIDANCE SERVICES IN COMPULSORY EDUCATION IN PROMOTING EQUITY",
+      "event": "EUROPEAN CONFERENCE ON EDUCATIONAL RESEARCH: EDUCATION AND CULTURAL CHANGE",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Helsinki",
+      "country": "Finlandia",
+      "date": "2010-08-26",
+      "scope": "Internacional no UE",
+      "sourceRecord": 25
+    },
+    {
+      "id": "congress-26",
+      "type": "congress",
+      "title": "EDUCATION POLICY ANALYSIS ON EQUITY FROM THE PERSPECTIVE OF SUSTAINABLE CHANGE AND IMPROVEMENT",
+      "event": "EUROPEAN EDUCATIONAL ON EDUCATIONAL RESEARCH: EDUCATION AND CULTURAL CHANGE",
+      "mode": "general",
+      "participation": "Participativo - Otros",
+      "city": "Helsinki",
+      "country": "Finlandia",
+      "date": "2010-08-25",
+      "scope": "Internacional no UE",
+      "sourceRecord": 26
+    },
+    {
+      "id": "congress-27",
+      "type": "congress",
+      "title": "ANALYSIS OF EDUCATION POLICIES IN SPAIN: EMPIRICAL EVIDENCE FOR DESIGNING AMODEL TO EVALUATE EDUCATIONAL AND PROFESSIONAL GUIDANCE",
+      "event": "EUROPEAN CONFERENCE ON EDUCATIONAL RESEARCH ECER",
+      "mode": "general",
+      "participation": "Participativo - Póster",
+      "city": "Viena",
+      "country": "Austria",
+      "date": "2009-09-29",
+      "scope": "Internacional no UE",
+      "sourceRecord": 27
+    }
+  ],
+  "mobility": [
+    {
+      "institution": "University of Mons",
+      "city": "Mons",
+      "country": "Bélgica",
+      "start": "2015-05-04",
+      "type": "Estancia posdoctoral",
+      "topic": "Metodología de investigación y equidad educativa"
+    }
+  ],
+  "researchPeriods": {
+    "uniqueRecords": 1,
+    "rawEntries": 2,
+    "date": "2022-11-10",
+    "verifiedTotal": null,
+    "note": "Dos anotaciones idénticas de un tramo con fecha 10/11/2022; no permiten determinar si son dos tramos distintos. Confirmar con acreditación oficial."
+  },
+  "services": [
+    {
+      "id": "consulting",
+      "title": {
+        "es": "Consultoría y evaluación",
+        "en": "Consulting and evaluation"
+      },
+      "description": {
+        "es": "Evaluación educativa, equidad, orientación y análisis de políticas y programas.",
+        "en": "Educational evaluation, equity, guidance and policy and programme analysis."
+      }
+    },
+    {
+      "id": "speaking",
+      "title": {
+        "es": "Conferencias y seminarios",
+        "en": "Keynotes and seminars"
+      },
+      "description": {
+        "es": "Investigación educativa, desarrollo profesional y comunicación científica.",
+        "en": "Educational research, professional development and science communication."
+      }
+    },
+    {
+      "id": "ai",
+      "title": {
+        "es": "Formación en IA e integridad académica",
+        "en": "AI and academic integrity training"
+      },
+      "description": {
+        "es": "Competencia investigadora, uso ético de IA y práctica informada por la evidencia.",
+        "en": "Research competence, ethical use of AI and evidence-informed practice."
+      }
+    },
+    {
+      "id": "partnership",
+      "title": {
+        "es": "Convenios y colaboración",
+        "en": "Partnerships and collaboration"
+      },
+      "description": {
+        "es": "Proyectos, redes y transferencia de conocimiento con instituciones educativas.",
+        "en": "Projects, networks and knowledge transfer with educational institutions."
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<section id="trayectoria" class="section shell">
+  <div class="section-heading">
+    <div><p class="eyebrow" data-i18n="careerKicker">Perfil académico</p><h2 data-i18n="careerTitle">Trayectoria y cargos</h2></div>
+    <p data-i18n="careerIntro">Una trayectoria al servicio de la equidad educativa, la formación y la cooperación internacional.</p>
+  </div>
+  <div class="segmented" id="career-filters" aria-label="Filtros de trayectoria"></div>
+  <div class="timeline" id="timeline" aria-live="polite"></div>
+  <div class="career-bottom">
+    <div><h3 data-i18n="education">Formación académica</h3><div id="education-list" class="compact-list"></div></div>
+    <div><h3 data-i18n="mobility">Movilidad investigadora</h3><div id="mobility-list" class="compact-list"></div></div>
+  </div>
+</section>
+<section id="proyectos" class="section band">
+  <div class="shell">
+    <div class="section-heading">
+      <div><p class="eyebrow" data-i18n="projectsKicker">Investigación aplicada</p><h2 data-i18n="projectsTitle">Proyectos y transferencia</h2></div>
+      <p data-i18n="projectsIntro">Investigación competitiva, colaboración institucional y transferencia de conocimiento.</p>
+    </div>
+    <div class="segmented" id="project-tabs" aria-label="Tipos de proyecto"></div>
+    <div class="filter-bar">
+      <label class="search-control"><span data-i18n="searchProjects">Buscar proyectos</span><input id="project-search" type="search" data-placeholder="projectPlaceholder" placeholder="Título, entidad, financiación…" /></label>
+      <label><span data-i18n="scope">Ámbito</span><select id="project-scope"></select></label>
+    </div>
+    <div class="result-meta" id="project-count" role="status"></div>
+    <div class="project-grid" id="projects-grid"></div>
+    <button class="button secondary load-more" id="project-more" type="button" data-i18n="moreProjects">Ver más proyectos</button>
+    <p class="fineprint" data-i18n="fundingDisclaimer">Las cuantías son las totales consignadas en el CVN, no ingresos personales. El rol se muestra según la información disponible.</p>
+  </div>
+</section>
+<section id="publicaciones" class="section shell">
+  <div class="section-heading">
+    <div><p class="eyebrow" data-i18n="publicationsKicker">Producción y conocimiento</p><h2 data-i18n="publicationsTitle">Publicaciones</h2></div>
+    <p data-i18n="publicationsIntro">Consulta las referencias por año, tipo y fuente de impacto; abre los detalles para exportar la cita.</p>
+  </div>
+  <div class="filter-bar publications-filter">
+    <label class="search-control"><span data-i18n="searchPublications">Buscar publicaciones</span><input id="publication-search" type="search" data-placeholder="publicationPlaceholder" placeholder="Título, autor, revista, DOI…" /></label>
+    <label><span data-i18n="year">Año</span><select id="publication-year"></select></label>
+    <label><span data-i18n="type">Tipología</span><select id="publication-type"></select></label>
+    <label><span data-i18n="impact">Fuente de impacto</span><select id="publication-impact"></select></label>
+  </div>
+  <div class="results-line"><div class="result-meta" id="publication-count" role="status"></div><button class="text-btn" type="button" id="publication-reset" data-i18n="reset">Limpiar filtros</button></div>
+  <div class="publications-list" id="publication-list"></div>
+  <button class="button secondary load-more" id="publication-more" type="button" data-i18n="morePublications">Ver más publicaciones</button>
+  <p class="fineprint" data-i18n="publicationsDisclaimer">Fuente de impacto tal como figura en el CVN; no refleja necesariamente la indexación vigente. Citas orientativas; revisa la referencia original.</p>
+</section>
+<section id="congresos" class="section band">
+  <div class="shell">
+    <div class="section-heading">
+      <div><p class="eyebrow" data-i18n="eventsKicker">Conocimiento compartido</p><h2 data-i18n="eventsTitle">Congresos y divulgación</h2></div>
+      <p data-i18n="eventsIntro">Ponencias invitadas, participación científica y acciones de divulgación en distintas instituciones y países.</p>
+    </div>
+    <div class="segmented" id="event-tabs" aria-label="Tipos de participación"></div>
+    <div class="filter-bar">
+      <label class="search-control"><span data-i18n="searchEvents">Buscar actividad</span><input id="event-search" type="search" data-placeholder="eventPlaceholder" placeholder="Título o evento…" /></label>
+      <label><span data-i18n="country">País</span><select id="event-country"></select></label>
+      <label><span data-i18n="city">Ciudad</span><select id="event-city"></select></label>
+    </div>
+    <div class="result-meta" id="event-count" role="status"></div>
+    <div class="event-grid" id="event-grid"></div>
+    <button class="button secondary load-more" id="event-more" type="button" data-i18n="moreEvents">Ver más actividades</button>
+  </div>
+</section>
+<dialog id="publication-dialog" class="detail-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-shell">
+    <div class="dialog-head"><span class="eyebrow" data-i18n="publicationDetail">Detalle de la publicación</span><button type="button" class="icon-button" id="dialog-close" aria-label="Cerrar / Close">×</button></div>
+    <div id="dialog-content"></div>
+  </div>
+</dialog>

@@ -1,0 +1,53 @@
+---
+import '../styles/global.css';
+import cv from '../data/cv.json';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Catalog from '../components/Catalog.astro';
+import Contact from '../components/Contact.astro';
+const metadata = {
+ '@context':'https://schema.org','@type':'Person',name:cv.profile.name,jobTitle:cv.profile.title.es,
+ affiliation:{'@type':'CollegeOrUniversity',name:cv.profile.institution},email:cv.profile.email,
+ sameAs:['https://orcid.org/'+cv.profile.orcid],knowsAbout:cv.profile.interests.es,
+};
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Web académica de José Sánchez-Santamaría, Profesor Titular de Universidad en la UCLM. Investigación en equidad educativa, orientación, competencia investigadora e inteligencia artificial." />
+  <meta name="theme-color" content="#701e39" />
+  <title>José Sánchez-Santamaría · Web académica UCLM</title>
+  <link rel="icon" href={import.meta.env.BASE_URL+'favicon.svg'} type="image/svg+xml" />
+  <script type="application/ld+json" set:html={JSON.stringify(metadata)} />
+  <script is:inline>
+    try {const saved=localStorage.getItem('cv-theme');const dark=saved?saved==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=dark?'dark':'light'} catch {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
+  <Header />
+  <main id="main">
+    <Hero />
+    <Catalog />
+    <Contact />
+    <section class="shell methods" id="criterios">
+      <details>
+        <summary data-i18n="dataCriteria">Fuente y criterios de depuración de los datos</summary>
+        <div class="methods-body" id="methods-content"></div>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <div><strong>José Sánchez-Santamaría</strong><p>UCLM · Cuenca, España</p></div>
+      <div><a href={'https://orcid.org/'+cv.profile.orcid} target="_blank" rel="noopener noreferrer">ORCID ›</a><a href={'mailto:'+cv.profile.email} data-i18n="navContact">Contacto</a></div>
+      <p data-i18n="footerSource">CVN actualizado a 28/12/2026.</p>
+    </div>
+  </footer>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript><div class="shell noscript">Activa JavaScript para consultar los filtros del CV. / Enable JavaScript for the CV filters.</div></noscript>
+  <script src="../lib/client.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+---
+import cv from '../data/cv.json';
+const p = cv.profile;
+const competitive = cv.projects.filter(x => x.category === 'competitive' && x.kind === 'project').length;
+const transfer = cv.projects.filter(x => x.category === 'transfer').length;
+const published = cv.publications.filter(x => x.status === 'cvn').length;
+const kpis = [
+  {value:competitive, label:'Proyectos competitivos', key:'kpiProjects', note:'Excluye ayuda de movilidad', noteKey:'kpiProjectsNote', link:'#proyectos'},
+  {value:published, label:'Referencias depuradas', key:'kpiPublications', note:'Excluye la referencia de 2027', noteKey:'kpiPublicationsNote', link:'#publicaciones'},
+  {value:cv.researchPeriods.uniqueRecords, label:'Registro único de tramo', key:'kpiPeriods', note:'Total de tramos pendiente de confirmar', noteKey:'kpiPeriodsNote', link:'#criterios'},
+  {value:cv.mobility.length, label:'Estancia registrada', key:'kpiMobility', note:'Más una ayuda de movilidad', noteKey:'kpiMobilityNote', link:'#trayectoria'},
+];
+---
+<section class="hero shell" aria-labelledby="hero-title">
+  <div class="hero-content">
+    <p class="eyebrow"><span class="eyebrow-dot"></span> <span data-i18n="heroTop">Investigación · Docencia · Transferencia</span></p>
+    <h1 id="hero-title">José Sánchez-<br class="hero-break"/>Santamaría<span class="accent">.</span></h1>
+    <p class="hero-role" data-dynamic="role">{p.title.es}</p>
+    <p class="hero-location"><span>Universidad de Castilla-La Mancha</span><span class="muted" data-dynamic="faculty">{p.faculty.es}</span></p>
+    <p class="hero-summary" data-dynamic="summary">{p.summary.es}</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#publicaciones"><span data-i18n="exploreResearch">Explorar investigación</span><span aria-hidden="true">›</span></a>
+      <a class="button secondary" href="#contacto" data-i18n="getInTouch">Colaborar y contactar</a>
+    </div>
+    <a class="orcid-link" href={'https://orcid.org/'+p.orcid} target="_blank" rel="noopener noreferrer"><span class="orcid-icon">iD</span> ORCID <span class="mono">{p.orcid}</span> <span aria-hidden="true">›</span></a>
+  </div>
+  <aside class="hero-panel" aria-label="Cargos y líneas de investigación">
+    <div class="panel-top"><span class="panel-label" data-i18n="researchFocus">Áreas de investigación</span><span class="panel-accent"></span></div>
+    <div class="focus-list" id="focus-list">{p.interests.es.map((i,idx)=><div class="focus-row"><span class="focus-icon" aria-hidden="true">{['+','›','◎','◇','≋'][idx]}</span><span>{i}</span></div>)}</div>
+    <div class="panel-roles" id="role-list">{p.roles.map(r=><p>{r}</p>)}</div>
+    <span class="panel-orb" aria-hidden="true"></span>
+  </aside>
+</section>
+<section class="metrics-wrap" aria-label="Indicadores del CVN">
+  <div class="shell metrics">
+    {kpis.map(k=><a href={k.link} class="metric">
+      <strong class="metric-number" data-count={k.value}>{k.value}</strong>
+      <span class="metric-label" data-i18n={k.key}>{k.label}</span>
+      <span class="metric-note" data-i18n={k.noteKey}>{k.note}</span>
+    </a>)}
+  </div>
+  <div class="shell metric-source"><span data-i18n="metricSource">Fuente: CVN UCLM · 28/12/2026 · Cómputos sobre los registros publicados en esta web.</span><a href="#criterios" data-i18n="metricMethod">Criterios de cómputo ›</a></div>
+</section>
